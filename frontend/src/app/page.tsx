@@ -10,7 +10,7 @@ export default function Home() {
     return <>
     <header><button className="logo" onClick={() => setView("home")} aria-label="Booktimes home"><span className="logo-icon">b<span>✦</span></span>booktimes<span className="logo-dot">.</span></button>
       <nav><a href="/#stories" onClick={() => setView("home")}>{"Our stories"}</a><a href="/#how" onClick={() => setView("home")}>{"How it works"}</a></nav>
-      <div className="header-actions"><span className="language">Books in English &amp; Tamil</span><button className="saved" disabled={!ready || busy} onClick={loadSaved}>♡ <span>{"My stories"}</span></button><Link href="/sign-in" className="sign-in-button">Sign in</Link></div>
+      <div className="header-actions"><button className="saved" disabled={!ready || busy} onClick={loadSaved}>♡ <span>{"My stories"}</span></button><Link href="/sign-in" className="sign-in-button">Sign in</Link></div>
     </header>
     {error && <div className="error" role="alert">{error}<button onClick={() => setError("")} aria-label="Dismiss error">×</button></div>}
     {view === "home" && <Storefront {...state}/>}
