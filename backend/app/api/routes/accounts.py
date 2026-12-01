@@ -15,6 +15,7 @@ class Credentials(BaseModel):
 
 class Registration(Credentials):
     name: str = Field(min_length=1, max_length=100)
+    mobile: str = Field(min_length=8, max_length=25)
 
 
 def active(request):
@@ -39,7 +40,7 @@ def limit_source(request):
 @router.post("/register", status_code=201)
 def register(payload: Registration, request: Request):
     limit_source(request)
-    account, token = service.register(request.app.state.repo, payload.name, payload.email, payload.password, active(request))
+    account, token = service.register(request.app.state.repo, payload.name, payload.email, payload.password, active(request), mobile=payload.mobile)
     return response(account, token, 201)
 
 

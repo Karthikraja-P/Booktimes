@@ -160,6 +160,17 @@ nav a:hover,.text-button:hover {
 .account-switch { margin:24px 0 16px; }
 .account-switch a { text-decoration:underline; text-underline-offset:4px; }
 .account-actions { display:flex; flex-direction:column; gap:14px; margin-top:24px; align-items:stretch; }
+.mobile-hint { font-size:13px; color:var(--muted); font-weight:500; }
+nav.category-list { display:flex; flex-direction:column; align-items:stretch; gap:12px; max-width:1240px; margin:0 auto; padding:22px 5%; order:initial; }
+.category-list>span { font-size:13px; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted); }
+.category-list ul { display:flex; flex-wrap:wrap; gap:10px; list-style:none; padding:0; margin:0; }
+.category-list button { display:flex; align-items:center; gap:8px; padding:10px 15px; border:1px solid var(--line); border-radius:999px; background:#f5f4e8; font-size:15px; font-weight:700; }
+.category-list button small { display:inline-grid; place-items:center; min-width:22px; height:22px; border-radius:50%; background:#ffffff80; font-size:12px; color:var(--ink); }
+.category-list button[aria-pressed="true"] { background:var(--green); color:var(--paper); border-color:var(--green); }
+.category-list button:hover { border-color:var(--green); }
+.category-list button:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+.category-results { color:var(--muted); font-size:16px; margin:20px 0; }
+@media(max-width:650px) { nav.category-list { padding:16px 5%; } .category-list ul { flex-wrap:nowrap; overflow-x:auto; padding:3px 3px 10px; } .category-list li { flex-shrink:0; } }
 .auth-shell { padding:32px 5% 64px; min-height:calc(100vh - 100px); background:radial-gradient(ellipse at 10% 95%,#e9eddc 0,transparent 42%),radial-gradient(ellipse at 95% 5%,#f6e8d5 0,transparent 40%); }
 .auth-frame { display:grid; grid-template-columns:1fr 1.05fr; width:100%; max-width:1120px; border:1px solid #dedfce; border-radius:28px; overflow:hidden; box-shadow:0 20px 65px #293e3610; background:#fffdf8; }
 .account-artwork { position:relative; padding:42px 40px 32px; background:#284e3e; color:#fff3d8; display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; }

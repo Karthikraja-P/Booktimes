@@ -15,7 +15,7 @@ export function AccountScreen({ mode }: { mode: "sign-in" | "sign-up" }) {
         if (signingUp && password !== form.get("confirm")) { setError("Passwords do not match."); return; }
         setBusy(true); setError("");
         try {
-            await api(`/auth/${signingUp ? "register" : "login"}`, {method:"POST", body:JSON.stringify({email:form.get("email"), password, ...(signingUp ? {name:form.get("name")} : {})})});
+            await api(`/auth/${signingUp ? "register" : "login"}`, {method:"POST", body:JSON.stringify({email:form.get("email"), password, ...(signingUp ? {name:form.get("name"),mobile:form.get("mobile")} : {})})});
             window.location.assign("/account");
         } catch (e) { setError((e as Error).message); setBusy(false); }
     }
@@ -30,6 +30,7 @@ export function AccountScreen({ mode }: { mode: "sign-in" | "sign-up" }) {
                 <fieldset disabled={busy} className="account-fields">
                     {signingUp && <label>Your name<input required maxLength={100} type="text" name="name" autoComplete="name" placeholder="Your name" /></label>}
                     <label>Email address<input required maxLength={254} type="email" name="email" autoComplete="email" placeholder="you@example.com" /></label>
+                    {signingUp && <label>Mobile number<input required minLength={8} maxLength={25} type="tel" name="mobile" autoComplete="tel" placeholder="10-digit mobile or +country code"/><small className="mobile-hint">For international numbers, include the +country code.</small></label>}
                     <PasswordField name="password" label="Password" minLength={signingUp ? 12 : 1} autoComplete={signingUp ? "new-password" : "current-password"} placeholder={signingUp ? "At least 12 characters" : "Your password"}/>
                     {signingUp && <PasswordField name="confirm" label="Confirm password" minLength={12} autoComplete="new-password" placeholder="Enter your password again"/>}
                     <button className="primary account-submit" type="submit">{busy ? <><span className="account-spinner" aria-hidden="true"/> Please wait…</> : <>{signingUp ? "Create account" : "Sign in"}<span aria-hidden="true">↗</span></>}</button>

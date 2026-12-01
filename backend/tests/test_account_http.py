@@ -16,8 +16,9 @@ class AccountHttp(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ, {"SQLITE_PATH":temp+"/db", "ASSET_ROOT":temp+"/assets", "APP_ORIGIN":"http://localhost:3001"}):
             with TestClient(app) as browser:
                 origin={"Origin":"http://localhost:3001"}
-                details={"name":"Synthetic Parent", "email":"parent@example.test", "password":"A long test password!"}
+                details={"name":"Synthetic Parent", "mobile":"9876543210", "email":"parent@example.test", "password":"A long test password!"}
                 self.assertEqual(browser.post("/api/auth/register",json=details).status_code,403)
+                self.assertEqual(browser.post("/api/auth/register",headers=origin,json={k:v for k,v in details.items() if k!="mobile"}).status_code,422)
                 browser.post("/api/session",headers=origin)
                 old=browser.cookies.get("bt_session")
                 from app.services.accounts import session

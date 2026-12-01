@@ -79,9 +79,14 @@ def new_session(repo, account):
     return token
 
 
-def register(repo, name, email, password, guest=None):
+def register(repo, name, email, password, guest=None, *, mobile=""):
     email = normalize_email(email)
     throttle(repo, "email:" + email)
+    mobile = re.sub(r"[\s()\-]", "", mobile)
+    if re.fullmatch(r"[6-9][0-9]{9}", mobile):
+        mobile = "+91" + mobile
+    if not re.fullmatch(r"\+[1-9][0-9]{7,14}", mobile):
+        raise RuleError("INVALID_MOBILE", "Enter a 10-digit Indian mobile number or an international number with its +country code.")
     name = re.sub(r"\s+", " ", name).strip()
     if not 1 <= len(name) <= 100 or any(ord(c) < 32 for c in name):
         raise RuleError("INVALID_NAME", "Enter your name (1-100 characters).")
@@ -99,7 +104,7 @@ def register(repo, name, email, password, guest=None):
         account_owner = secrets.token_hex(16)
         claim_id = "account_owner_" + account_owner
         repo.save({**record("account_owner", account_owner), "id": claim_id})
-    account = {**record("account", account_owner), "id": account_key(email), "name": name, "email": email, "password_hash": encoded}
+    account = {**record("account", account_owner), "id": account_key(email), "name": name, "email": email, "mobile": mobile, "password_hash": encoded}
     try:
         account = repo.save(account)
     except Conflict:
