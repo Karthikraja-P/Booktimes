@@ -22,7 +22,6 @@ export function AccountScreen({ mode }: { mode: "sign-in" | "sign-up" }) {
     return <>
         <header><Link href="/" className="logo">booktimes<span className="logo-dot">.</span></Link><Link href="/">Back to stories</Link></header>
         <main className="account-shell auth-shell"><div className="auth-frame"><AccountArtwork/><section className="account-card" aria-labelledby="account-title">
-            <div className="account-mode-links" aria-label="Account access"><Link href="/sign-in" aria-current={!signingUp ? "page" : undefined}>Sign in</Link><Link href="/sign-up" aria-current={signingUp ? "page" : undefined}>Sign up</Link></div>
             <span className="eyebrow">YOUR BOOKTIMES ACCOUNT</span>
             <h1 id="account-title">{signingUp ? "A new chapter starts here." : "Welcome back."}</h1>
             {!signingUp && <p>Sign in to return to your stories and book orders.</p>}
