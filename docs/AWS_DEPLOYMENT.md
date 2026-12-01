@@ -6,13 +6,13 @@
 | --- | --- |
 | Region | Mumbai (`ap-south-1`) |
 | CloudFormation stack | `booktimes-backend-dev` |
-| Stack status | `CREATE_COMPLETE` |
+| Stack status | `UPDATE_COMPLETE` |
 | API base URL | `https://rndywb4bha.execute-api.ap-south-1.amazonaws.com` |
 | Health endpoint | `/api/health` |
 | Runtime | Python 3.13, FastAPI + Mangum |
 | Storage | Dedicated DynamoDB table and private encrypted S3 bucket |
 | Studio token | AWS Secrets Manager; token is not stored in this repository |
-| Deployed backend source commit | `02c99330926ced33326110417e7230866428ca6c` |
+| Deployed backend source commit | `17a87c27eaae0439db15cf40b7481ba49ea12b36` |
 | Image processing | Manual in ChatGPT |
 | Checkout | Disabled in the current milestone |
 
@@ -29,7 +29,9 @@ Executed `scripts/smoke-aws.py` from AWS CloudShell against the actual deployed 
 - Studio task start, synthetic preview upload and exact-result customer approval: success.
 - Synthetic customer data removed and session revoked after the check.
 
-The smoke script retrieved the studio secret directly into memory for its API calls. No secret value was logged or saved. The earlier GitHub checks passed all 19 backend tests and the frontend typecheck/build; the Lambda packaging workflow also passed.
+The smoke script retrieved the studio secret directly into memory for its API calls. No secret value was logged or saved.
+
+The admin backend update at commit `17a87c27eaae0439db15cf40b7481ba49ea12b36` passed all 37 backend tests in GitHub CI, including the full isolated HTTP/PDF flow; frontend typecheck/build also passed. SAM validation/build and deployment completed with `UPDATE_COMPLETE`. The live smoke checks above were repeated successfully. Authenticated `/api/admin/overview` returned the workspace, anonymous requests returned 401, and both providers reported not configured. No real payment or shipment was initiated.
 
 ## Local frontend connection
 
@@ -41,12 +43,12 @@ The frontend process launched inside the assistant's restricted execution sessio
 & 'C:\Users\ADMIN\Documents\Codex\2026-11-30\new-chat\booktimes\scripts\start-frontend.ps1' -ApiBaseUrl 'https://rndywb4bha.execute-api.ap-south-1.amazonaws.com'
 ```
 
-Keep the terminal open. The script uses port 3001 and does not stop or replace VastraX on port 3000. The assistant-started Booktimes process was stopped to free port 3001. Local browser-to-backend verification remains pending until the frontend is started outside that restricted session.
+Keep the terminal open. The script uses port 3001 and does not stop or replace VastraX on port 3000. The frontend is now running: `/admin` and `/orders` returned 200, and its proxied `/api/health` returned the deployed admin-enabled response. The admin login page was also visually checked in the browser.
 
 ## Studio access
 
-Open the stack's Outputs in the AWS console and find `StudioSecretArn`. An authorized operator can view that secret in Secrets Manager, then enter its value in the studio at http://localhost:3001/studio. Do not copy the token into GitHub or application source.
+Open the stack's Outputs in the AWS console and find `StudioSecretArn`. An authorized operator can view that secret in Secrets Manager, then enter its value at http://localhost:3001/admin or the standalone studio at http://localhost:3001/studio. Do not copy the token into GitHub or application source.
 
 ## Scope
 
-This is the development backend milestone. Whole-book production, PDF generation, payment/shipping integrations, customer accounts, production studio RBAC, and automated retention cleanup remain unfinished. Existing launch requirements in the implementation status still apply.
+This is a development backend. Persistent catalogue/pricing, immutable templates, manual whole-book page production, private PDF generation, revision approvals, corrections/retries, and payment/shipping adapters are implemented. See `ADMIN_WORKSPACE.md` for their workflow and limits. Real artwork, provider credentials and live provider acceptance tests are still required. Customer accounts, per-employee roles, background rendering, refund/courier operations, and automated retention cleanup remain launch work.
