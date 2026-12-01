@@ -160,6 +160,52 @@ nav a:hover,.text-button:hover {
 .account-switch { margin:24px 0 16px; }
 .account-switch a { text-decoration:underline; text-underline-offset:4px; }
 .account-actions { display:flex; flex-direction:column; gap:14px; margin-top:24px; align-items:stretch; }
+.auth-shell { padding:32px 5% 64px; min-height:calc(100vh - 100px); background:radial-gradient(ellipse at 10% 95%,#e9eddc 0,transparent 42%),radial-gradient(ellipse at 95% 5%,#f6e8d5 0,transparent 40%); }
+.auth-frame { display:grid; grid-template-columns:1fr 1.05fr; width:100%; max-width:1120px; border:1px solid #dedfce; border-radius:28px; overflow:hidden; box-shadow:0 20px 65px #293e3610; background:#fffdf8; }
+.account-artwork { position:relative; padding:42px 40px 32px; background:#284e3e; color:#fff3d8; display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; }
+.account-chapter { display:block; font-size:12px; font-weight:700; letter-spacing:2px; color:#c2cfaf; }
+.account-art-heading h2 { font-size:clamp(36px,4vw,54px); line-height:1.12; font-weight:500; margin:22px 0 0; letter-spacing:-1px; }
+.account-art-heading h2 em { font-style:normal; color:#e4bb89; }
+.account-book-art { width:100%; max-width:440px; margin:0 auto; display:block; }
+.account-art-footer { display:flex; align-items:center; gap:16px; padding-top:8px; }
+.account-art-star { display:grid; place-items:center; width:44px; height:44px; flex-shrink:0; border:1px solid #78917b; border-radius:50%; color:#e4bb89; font-size:24px; }
+.account-art-footer strong { font-size:16px; }
+.account-art-footer p { margin:3px 0 0; font-size:14px; color:#c2cfaf; }
+.auth-frame .account-card { max-width:none; padding:36px 44px 28px; border:0; border-radius:0; align-self:center; }
+.account-mode-links { display:flex; gap:4px; padding:5px; background:#eeefe6; border-radius:12px; margin-bottom:28px; }
+.account-mode-links a { width:50%; padding:9px 12px; text-align:center; font-size:15px; border-radius:8px; color:var(--muted); transition:background .15s,box-shadow .15s; }
+.account-mode-links a[aria-current="page"] { background:#fffdf8; color:var(--green); box-shadow:0 2px 6px #293e3612; }
+.auth-frame .eyebrow { font-size:11px; letter-spacing:1.8px; color:var(--muted); }
+.auth-frame .account-card h1 { font-size:34px; margin:10px 0 22px; letter-spacing:-.7px; }
+.auth-frame .account-card>p:not(.account-switch):not(.account-notice) { margin:-10px 0 24px; color:var(--muted); }
+.auth-frame .account-fields { gap:16px; }
+.auth-frame .account-fields label { font-size:15px; }
+.auth-frame .account-fields input { background:#fcfbf5; border-color:#dddccc; font-size:16px; min-height:50px; transition:border-color .15s,box-shadow .15s; }
+.auth-frame .account-fields input:focus { outline:none; border-color:#52735b; box-shadow:0 0 0 3px #52735b18; background:white; }
+.auth-frame .account-notice { color:#8c3829; background:#fbeae3; border-left:3px solid #bf6d57; }
+.account-submit { display:flex; align-items:center; justify-content:center; gap:12px; width:100%; margin-top:6px; min-height:52px; border-radius:11px; box-shadow:0 5px 12px #254f3e14; }
+.account-submit>span:last-child:not(.account-spinner) { font-size:23px; }
+.auth-frame .account-switch { text-align:center; font-size:14px; padding-top:20px; border-top:1px solid var(--line); margin-bottom:0; }
+.account-spinner { width:18px; height:18px; border:2px solid #ffffff60; border-top-color:white; border-radius:50%; animation:account-spin .8s linear infinite; }
+@keyframes account-spin { to { transform:rotate(360deg); } }
+@media(max-width:850px) {
+  .auth-frame { grid-template-columns:1fr; max-width:640px; }
+  .account-artwork { padding:26px 30px; min-height:140px; }
+  .account-chapter { font-size:10px; }
+  .account-art-heading h2 { font-size:32px; margin-top:12px; }
+  .account-art-heading h2 br { display:none; }
+  .account-art-heading h2 em:before { content:" "; }
+  .account-book-art { position:absolute; width:200px; right:-18px; top:0; opacity:.4; }
+  .account-art-footer { display:none; }
+  .account-art-heading { position:relative; z-index:1; }
+}
+@media(max-width:500px) {
+  .auth-shell { padding:16px 4% 40px; }
+  .auth-frame { border-radius:20px; }
+  .auth-frame .account-card { padding:24px 22px 28px; }
+  .auth-frame .account-card h1 { font-size:30px; }
+  .account-mode-links { margin-bottom:24px; }
+}
 .password-field { display:grid; gap:8px; }
 .password-input { position:relative; }
 .password-input input { padding-right:54px; }
