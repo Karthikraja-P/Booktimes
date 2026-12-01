@@ -1,0 +1,32 @@
+export type Book = {
+    id: string;
+    title: string;
+    ta: string;
+    collection: string;
+    age: string;
+    color: string;
+    symbol: string;
+    description: string;
+    available: boolean;
+};
+export type Collection = {
+    id: string;
+    title: string;
+    ta: string;
+    symbol: string;
+    color: string;
+};
+export type Draft = {
+    id: string;
+    book_id: string;
+    name: string;
+    state: string;
+    identity_id: string | null;
+};
+export type Job = {
+    id: string;
+    draft_id: string;
+    state: string;
+    output_id: string | null;
+    error: string | null;
+};
