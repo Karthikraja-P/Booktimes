@@ -12,7 +12,7 @@
 | Runtime | Python 3.13, FastAPI + Mangum |
 | Storage | Dedicated DynamoDB table and private encrypted S3 bucket |
 | Studio token | AWS Secrets Manager; token is not stored in this repository |
-| Deployed backend source commit | `17a87c27eaae0439db15cf40b7481ba49ea12b36` |
+| Deployed backend source commit | `ce38207086997502d829838eeff3773856514532` |
 | Image processing | Manual in ChatGPT |
 | Checkout | Disabled in the current milestone |
 
@@ -51,4 +51,10 @@ Open the stack's Outputs in the AWS console and find `StudioSecretArn`. An autho
 
 ## Scope
 
-This is a development backend. Persistent catalogue/pricing, immutable templates, manual whole-book page production, private PDF generation, revision approvals, corrections/retries, and payment/shipping adapters are implemented. See `ADMIN_WORKSPACE.md` for their workflow and limits. Real artwork, provider credentials and live provider acceptance tests are still required. Customer accounts, per-employee roles, background rendering, refund/courier operations, and automated retention cleanup remain launch work.
+This is a development backend. Persistent catalogue/pricing, immutable templates, manual whole-book page production, private PDF generation, revision approvals, corrections/retries, customer email/password accounts, and payment/shipping adapters are implemented. See `ADMIN_WORKSPACE.md` and `CUSTOMER_ACCOUNTS.md` for their workflow and limits. Real artwork, provider credentials and live provider acceptance tests are still required. Email verification/recovery, per-employee roles, background rendering, refund/courier operations, and automated retention cleanup remain launch work.
+
+## Customer account update
+
+Commit `ce38207086997502d829838eeff3773856514532` passed backend and frontend CI (48 backend tests plus frontend typecheck/build) and was deployed through SAM to the same stack. Live API checks passed registration, authenticated profile access, rejection of customer access to administration, sign-out, wrong-password rejection and login through a separate cookie session. Only a synthetic account with a random password and an `example.invalid` email was used; its sessions were signed out. No real customer credentials were used. The synthetic account record remains in the development table.
+
+The local sign-in and sign-up pages were checked for working eye toggles, wider 640-pixel desktop cards and the requested text removals. Customer accounts are enabled; no simulated OTP or login fallback is used.
