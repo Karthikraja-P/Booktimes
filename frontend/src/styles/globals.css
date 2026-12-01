@@ -475,7 +475,7 @@ nav a:hover,.text-button:hover {
   font-size:15px;
   background:#f8f8ed
 }
-.section {
+ .section {
   max-width:1240px;
   margin:0 auto;
   padding:74px 5%
@@ -1679,4 +1679,27 @@ label>small {
     flex-wrap:wrap;
     gap:4px 12px;
   }
+}
+.trust-strip.moving-strip {
+  display:block;
+  position:relative;
+  padding:20px 0;
+  overflow:hidden;
+  font-size:16px;
+}
+.trust-viewport { overflow:hidden; margin-right:52px; }
+.trust-track { display:flex; width:max-content; animation:trust-scroll 30s linear infinite; }
+.trust-group { display:flex; align-items:center; justify-content:space-around; flex-shrink:0; min-width:100vw; gap:64px; padding:0 32px; }
+.trust-group span { white-space:nowrap; }
+.moving-strip:hover .trust-track,
+.moving-strip:focus-within .trust-track,
+.moving-strip.is-paused .trust-track { animation-play-state:paused; }
+.trust-pause { position:absolute; right:8px; top:50%; transform:translateY(-50%); width:36px; height:36px; border:1px solid var(--line); border-radius:50%; background:var(--paper); font-size:16px; font-weight:700; }
+.trust-pause:focus-visible { outline:2px solid var(--green); outline-offset:2px; }
+@keyframes trust-scroll { to { transform:translateX(-50%); } }
+@media(prefers-reduced-motion:reduce) {
+  .trust-viewport { margin-right:0; }
+  .trust-track { animation:none; width:100%; }
+  .trust-group { min-width:0; width:100%; flex-wrap:wrap; gap:12px 24px; padding:0 20px; }
+  .trust-group[aria-hidden="true"], .trust-pause { display:none; }
 }
