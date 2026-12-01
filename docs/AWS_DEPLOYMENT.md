@@ -12,7 +12,7 @@
 | Runtime | Python 3.13, FastAPI + Mangum |
 | Storage | Dedicated DynamoDB table and private encrypted S3 bucket |
 | Studio token | AWS Secrets Manager; token is not stored in this repository |
-| Deployed backend source commit | `ce38207086997502d829838eeff3773856514532` |
+| Deployed backend source commit | `27ac94ecf34e90aa3627fd5ad33e013b98ebe4ee` |
 | Image processing | Manual in ChatGPT |
 | Checkout | Disabled in the current milestone |
 
@@ -58,3 +58,9 @@ This is a development backend. Persistent catalogue/pricing, immutable templates
 Commit `ce38207086997502d829838eeff3773856514532` passed backend and frontend CI (48 backend tests plus frontend typecheck/build) and was deployed through SAM to the same stack. Live API checks passed registration, authenticated profile access, rejection of customer access to administration, sign-out, wrong-password rejection and login through a separate cookie session. Only a synthetic account with a random password and an `example.invalid` email was used; its sessions were signed out. No real customer credentials were used. The synthetic account record remains in the development table.
 
 The local sign-in and sign-up pages were checked for working eye toggles, wider 640-pixel desktop cards and the requested text removals. Customer accounts are enabled; no simulated OTP or login fallback is used.
+
+## Required mobile number and category navigation
+
+Commit `27ac94ecf34e90aa3627fd5ad33e013b98ebe4ee` passed all 49 backend tests and frontend CI checks, then deployed through SAM. Live checks verified missing/invalid mobile rejection, valid registration, private normalized mobile persistence in DynamoDB, and logout. A synthetic account and reserved example telephone number were used, with no SMS sent. The synthetic account remains in the development table.
+
+The homepage category list was checked in the browser: Learning displayed only My ABC Adventure, Adventure stories displayed only The Little Explorer, and selecting a category scrolled the filtered book section into view. The signup telephone input was confirmed mandatory.
