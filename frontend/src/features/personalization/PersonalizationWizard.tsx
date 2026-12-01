@@ -12,10 +12,10 @@ export function PersonalizationWizard(state: BooktimesState) {
                 if (name.trim())
                     setStep(1);
             }}><label>Child’s name<input value={name} onChange={e => setName(e.target.value)} maxLength={50} required autoComplete="off" placeholder="e.g. Aarav"/></label><fieldset><legend>Story pronouns</legend><div className="option-row">{[["he", "He / him"], ["she", "She / her"], ["they", "They / them"]].map(([v, label]) => <label className={`option ${pronouns === v ? "selected" : ""}`} key={v}><input type="radio" name="pronouns" value={v} checked={pronouns === v} onChange={() => setPronouns(v)}/>{label}</label>)}</div></fieldset><label>Book language<select value={bookLanguage} onChange={e => setBookLanguage(e.target.value as "en" | "ta")}><option value="en">English</option><option value="ta">தமிழ் · Tamil</option></select><small>Only the book content changes language. The website stays in English.</small></label><button className="primary" type="submit">Continue to photo →</button></form>}
-      {step === 1 && <><p>Choose one clear, front-facing photo with just your child. Keep their face well lit and uncovered.</p><label className="upload">{photoUrl ? <img src={photoUrl} alt="Selected reference photo"/> : <span className="upload-icon">↥</span>}<strong>{photo ? photo.name : "Choose their photo"}</strong><span>JPEG or PNG · up to 8 MB · at least 256 × 256 px</span><input type="file" accept="image/jpeg,image/png" onChange={e => {
+      {step === 1 && <><p>Choose one clear, front-facing photo with just your child. Keep their face well lit and uncovered.</p><label className="upload">{photoUrl ? <img src={photoUrl} alt="Selected reference photo"/> : <span className="upload-icon">↥</span>}<strong>{photo ? photo.name : "Choose their photo"}</strong><span>JPEG or PNG · up to 4 MB · at least 256 × 256 px</span><input type="file" accept="image/jpeg,image/png" onChange={e => {
                 const f = e.target.files?.[0];
-                if (f && f.size > 8 * 1024 * 1024) {
-                    setError("Choose a photo under 8 MB.");
+                if (f && f.size > 4 * 1024 * 1024) {
+                    setError("Choose a photo under 4 MB.");
                     return;
                 }
                 setPhoto(f || null);

@@ -4,6 +4,7 @@ import secrets
 import time
 from fastapi import Request
 from ..services.personalization import RuleError
+from .secrets import get_admin_token
 
 
 def owner(request: Request):
@@ -17,7 +18,7 @@ def owner(request: Request):
 
 
 def admin(request: Request):
-    expected = os.getenv("ADMIN_TOKEN", "")
+    expected = get_admin_token()
     supplied = request.headers.get("authorization", "").removeprefix("Bearer ")
     if len(expected) < 32 or not secrets.compare_digest(supplied, expected):
         raise RuleError("UNAUTHORIZED", "Studio access is required.", 401)

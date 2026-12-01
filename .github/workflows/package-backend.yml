@@ -1,0 +1,27 @@
+name: Package Booktimes Lambda
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['backend/**', 'infra/aws/**', '.github/workflows/package-backend.yml']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: aws-actions/setup-sam@v2
+      - run: sam build --template-file infra/aws/template.json
+      - name: Create Lambda upload ZIP
+        run: |
+          cd .aws-sam/build/BackendFunction
+          zip -qr "$GITHUB_WORKSPACE/booktimes-lambda.zip" .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: booktimes-lambda
+          path: booktimes-lambda.zip
+          retention-days: 7

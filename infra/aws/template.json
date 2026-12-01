@@ -1,0 +1,59 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Transform": "AWS::Serverless-2016-10-31",
+  "Description": "Booktimes development backend: FastAPI Lambda, HTTP API, DynamoDB and private S3. No VastraX resources are changed.",
+  "Parameters": {
+    "AppOrigin": {"Type": "String", "Default": "http://localhost:3001", "Description": "Exact frontend origin, no trailing slash."},
+    "SecureCookies": {"Type": "String", "Default": "false", "AllowedValues": ["true", "false"], "Description": "Use true for an HTTPS production frontend."},
+    "ExistingTableName": {"Type": "String", "Default": "", "Description": "Optional dedicated Booktimes table with string partition key id and no sort key. Blank creates one."},
+    "ExistingBucketName": {"Type": "String", "Default": "", "Description": "Optional private bucket in this region. Only booktimes/ objects are accessed. Blank creates one."}
+  },
+  "Conditions": {
+    "CreateTable": {"Fn::Equals": [{"Ref": "ExistingTableName"}, ""]},
+    "CreateBucket": {"Fn::Equals": [{"Ref": "ExistingBucketName"}, ""]}
+  },
+  "Resources": {
+    "RecordsTable": {
+      "Type": "AWS::DynamoDB::Table", "Condition": "CreateTable", "DeletionPolicy": "Retain", "UpdateReplacePolicy": "Retain",
+      "Properties": {"BillingMode": "PAY_PER_REQUEST", "AttributeDefinitions": [{"AttributeName": "id", "AttributeType": "S"}], "KeySchema": [{"AttributeName": "id", "KeyType": "HASH"}], "SSESpecification": {"SSEEnabled": true}, "PointInTimeRecoverySpecification": {"PointInTimeRecoveryEnabled": true}}
+    },
+    "AssetsBucket": {
+      "Type": "AWS::S3::Bucket", "Condition": "CreateBucket", "DeletionPolicy": "Retain", "UpdateReplacePolicy": "Retain",
+      "Properties": {"PublicAccessBlockConfiguration": {"BlockPublicAcls": true, "BlockPublicPolicy": true, "IgnorePublicAcls": true, "RestrictPublicBuckets": true}, "BucketEncryption": {"ServerSideEncryptionConfiguration": [{"ServerSideEncryptionByDefault": {"SSEAlgorithm": "AES256"}}]}, "OwnershipControls": {"Rules": [{"ObjectOwnership": "BucketOwnerEnforced"}]}}
+    },
+    "AssetsTlsPolicy": {
+      "Type": "AWS::S3::BucketPolicy", "Condition": "CreateBucket",
+      "Properties": {
+        "Bucket": {"Ref": "AssetsBucket"},
+        "PolicyDocument": {"Version": "2012-10-17", "Statement": [{"Effect": "Deny", "Principal": "*", "Action": "s3:*", "Resource": [{"Fn::GetAtt": ["AssetsBucket", "Arn"]}, {"Fn::Sub": "${AssetsBucket.Arn}/*"}], "Condition": {"Bool": {"aws:SecureTransport": "false"}}}]}
+      }
+    },
+    "StudioSecret": {"Type": "AWS::SecretsManager::Secret", "Properties": {"Description": "Booktimes studio token; retrieve only for authorized operators.", "GenerateSecretString": {"PasswordLength": 48, "ExcludePunctuation": true}}},
+    "HttpApi": {"Type": "AWS::Serverless::HttpApi", "Properties": {"StageName": "$default", "DefaultRouteSettings": {"ThrottlingBurstLimit": 10, "ThrottlingRateLimit": 5}}},
+    "BackendFunction": {
+      "Type": "AWS::Serverless::Function",
+      "Properties": {
+        "CodeUri": "../../backend/", "Handler": "app.lambda_entry.handler", "Runtime": "python3.13", "Architectures": ["x86_64"], "MemorySize": 1024, "Timeout": 30,
+        "Environment": {"Variables": {
+          "APP_ORIGIN": {"Ref": "AppOrigin"}, "SECURE_COOKIES": {"Ref": "SecureCookies"}, "REPOSITORY": "dynamodb", "ASSET_STORAGE": "s3", "GENERATION_PROVIDER": "manual", "S3_PREFIX": "booktimes/", "ADMIN_SECRET_ARN": {"Ref": "StudioSecret"},
+          "DYNAMODB_TABLE": {"Fn::If": ["CreateTable", {"Ref": "RecordsTable"}, {"Ref": "ExistingTableName"}]},
+          "S3_BUCKET": {"Fn::If": ["CreateBucket", {"Ref": "AssetsBucket"}, {"Ref": "ExistingBucketName"}]}
+        }},
+        "Policies": [{"Version": "2012-10-17", "Statement": [
+          {"Effect": "Allow", "Action": ["dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:DeleteItem", "dynamodb:Scan"], "Resource": {"Fn::Sub": ["arn:${AWS::Partition}:dynamodb:${AWS::Region}:${AWS::AccountId}:table/${Table}", {"Table": {"Fn::If": ["CreateTable", {"Ref": "RecordsTable"}, {"Ref": "ExistingTableName"}]}}]}},
+          {"Effect": "Allow", "Action": ["s3:GetObject", "s3:PutObject", "s3:DeleteObject"], "Resource": {"Fn::Sub": ["arn:${AWS::Partition}:s3:::${Bucket}/booktimes/*", {"Bucket": {"Fn::If": ["CreateBucket", {"Ref": "AssetsBucket"}, {"Ref": "ExistingBucketName"}]}}]}},
+          {"Effect": "Allow", "Action": ["secretsmanager:GetSecretValue"], "Resource": {"Ref": "StudioSecret"}}
+        ]}],
+        "Events": {"ProxyApi": {"Type": "HttpApi", "Properties": {"ApiId": {"Ref": "HttpApi"}, "Path": "/api/{proxy+}", "Method": "ANY", "PayloadFormatVersion": "2.0"}}}
+      }
+    },
+    "BackendLogGroup": {"Type": "AWS::Logs::LogGroup", "Properties": {"LogGroupName": {"Fn::Sub": "/aws/lambda/${BackendFunction}"}, "RetentionInDays": 14}}
+  },
+  "Outputs": {
+    "ApiBaseUrl": {"Description": "Set frontend INTERNAL_API_URL to this value; restart Next.js.", "Value": {"Fn::Sub": "https://${HttpApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}"}},
+    "BackendFunctionName": {"Value": {"Ref": "BackendFunction"}},
+    "RecordsTableName": {"Value": {"Fn::If": ["CreateTable", {"Ref": "RecordsTable"}, {"Ref": "ExistingTableName"}]}},
+    "PrivateBucketName": {"Value": {"Fn::If": ["CreateBucket", {"Ref": "AssetsBucket"}, {"Ref": "ExistingBucketName"}]}},
+    "StudioSecretArn": {"Description": "Secret identifier only; token value is never an output.", "Value": {"Ref": "StudioSecret"}}
+  }
+}

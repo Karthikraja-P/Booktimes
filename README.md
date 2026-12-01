@@ -20,6 +20,8 @@ No photographs are sent to OpenAI automatically. No API charges, payment request
 
 ## Start locally
 
+For the AWS Lambda + DynamoDB + private S3 deployment, follow [infra/aws/README.md](infra/aws/README.md). The deployment template and script are separate from local Docker development. Set `frontend/.env.local` to the deployed API URL to connect localhost:3001 to AWS.
+
 Install Docker with a running engine, then from this directory:
 
 ```sh
@@ -37,7 +39,7 @@ For separate development: Python 3.12+, Node 24; install `backend/requirements-d
 - Responsive playful storefront, six thematic collections, filtering, English/Tamil catalogue titles and core personalization labels.
 - Concept catalogue: ABC book available for the preview workflow; other titles explicitly marked coming soon. Covers are CSS concepts, not final book artwork.
 - Child name, pronouns, language, initial realistic/semi-realistic style choices, dedication, reference upload and guardian consent.
-- Validated JPEG/PNG uploads; 8 MB limit, minimum dimensions, EXIF orientation correction and metadata stripping. Face suitability is a manual check.
+- Validated JPEG/PNG uploads; 4 MB limit, minimum dimensions, EXIF orientation correction and metadata stripping. Face suitability is a manual check.
 - Browser-scoped private sessions; protected asset access; server-persisted drafts and idempotent durable preview tasks.
 - Manual studio: token access, queue, private photo download, copyable ChatGPT instructions, task start, reviewed-result upload.
 - Customer status polling, resume in the same browser, preview display and immutable-result approval.
