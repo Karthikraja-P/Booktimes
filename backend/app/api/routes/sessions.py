@@ -30,8 +30,10 @@ def start_session(request: Request):
 @router.delete("/api/my-data")
 def delete_data(request: Request, user=Depends(owner)):
     database = request.app.state.repo
+    if any(o["payment_state"] == "paid" or o.get("shipment_id") for o in database.list("order", user)):
+        raise RuleError("ORDER_RETENTION", "Contact the studio to remove data linked to paid or shipped orders.", 409)
     # Revoke sessions first: prevents new customer writes during deletion.
-    for kind in ("session", "job", "draft", "asset"):
+    for kind in ("session", "job", "draft", "order", "asset"):
         for item in database.list(kind, user):
             if kind == "asset":
                 request.app.state.storage.delete(item["key"])

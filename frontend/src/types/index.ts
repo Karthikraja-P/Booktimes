@@ -1,4 +1,7 @@
 export type Book = {
+    languages?: ("en" | "ta")[];
+    styles?: string[];
+    cover_asset_id?: string | null;
     id: string;
     title: string;
     ta: string;

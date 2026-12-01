@@ -14,8 +14,10 @@ class LocalStorage:
             raise ValueError("Invalid asset key")
         return target
 
-    def put(self, content):
-        key = uuid4().hex + ".png"
+    def put(self, content, suffix=".png", content_type="image/png"):
+        if suffix not in (".png", ".pdf"):
+            raise ValueError("Unsupported asset type")
+        key = uuid4().hex + suffix
         self.path(key).write_bytes(content)
         return key
 
@@ -32,10 +34,12 @@ class S3Storage:
         self.client = boto3.client("s3", region_name=region)
         self.bucket, self.prefix = bucket, prefix
 
-    def put(self, content):
-        key = self.prefix + uuid4().hex + ".png"
+    def put(self, content, suffix=".png", content_type="image/png"):
+        if suffix not in (".png", ".pdf"):
+            raise ValueError("Unsupported asset type")
+        key = self.prefix + uuid4().hex + suffix
         self.client.put_object(Bucket=self.bucket, Key=key, Body=content,
-                               ContentType="image/png", ServerSideEncryption="AES256")
+                               ContentType=content_type, ServerSideEncryption="AES256")
         return key
 
     def get(self, key):
@@ -43,6 +47,9 @@ class S3Storage:
 
     def delete(self, key):
         self.client.delete_object(Bucket=self.bucket, Key=key)
+
+    def download_url(self, key):
+        return self.client.generate_presigned_url("get_object", Params={"Bucket": self.bucket, "Key": key}, ExpiresIn=300)
 
 
 def build_storage():

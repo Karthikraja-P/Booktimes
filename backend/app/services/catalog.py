@@ -30,5 +30,8 @@ BOOKS = [
 ]
 
 
-def get_book(book_id):
+def get_book(book_id, repo=None):
+    if repo is not None:
+        from .administration import books
+        return next((b for b in books(repo) if b["id"] == book_id and b.get("active", True)), None)
     return next((b for b in BOOKS if b["id"] == book_id), None)

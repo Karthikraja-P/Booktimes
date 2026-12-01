@@ -9,7 +9,7 @@ MAX_STORED_BYTES = 4 * 1024 * 1024
 Image.MAX_IMAGE_PIXELS = 20_000_000
 
 
-def normalize_image(raw):
+def normalize_image(raw, max_dimension=2048):
     if not raw or len(raw) > MAX_BYTES:
         raise RuleError("INVALID_FILE_SIZE",
                         "Choose a JPEG or PNG photo under 4 MB.")
@@ -25,7 +25,7 @@ def normalize_image(raw):
                     raise RuleError(
                         "IMAGE_TOO_SMALL", "Use a photo at least 256 pixels wide and high.")
                 image = ImageOps.exif_transpose(image).convert("RGB")
-                image.thumbnail((2048, 2048))
+                image.thumbnail((max_dimension, max_dimension))
                 while True:
                     output = BytesIO()
                     image.save(output, format="PNG")

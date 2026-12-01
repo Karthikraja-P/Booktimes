@@ -16,6 +16,6 @@ export default function Home() {
     {view === "home" && <Storefront {...state}/>}
     {view === "personalize" && <PersonalizationWizard {...state}/>}
     {view === "saved" && <MyStories {...state}/>}
-    <footer><a href="/" className="logo">booktimes<span className="logo-dot">.</span></a><p>Little readers. Big stories. Endless possibilities.</p><div><span>English & தமிழ்</span><a href="/studio">Story studio ↗</a></div><small>Development preview · Concept catalogue · Ordering not yet open</small></footer>
+    <footer><a href="/" className="logo">booktimes<span className="logo-dot">.</span></a><p>Little readers. Big stories. Endless possibilities.</p><div><span>English & தமிழ்</span><a href="/admin">Administration ↗</a></div><small>Development preview · Concept catalogue · Ordering not yet open</small></footer>
   </>;
 }

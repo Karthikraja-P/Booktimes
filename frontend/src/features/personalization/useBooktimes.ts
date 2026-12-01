@@ -50,6 +50,8 @@ export function useBooktimes() {
     useEffect(() => { titleRef.current?.focus(); }, [view, step]);
     function choose(book: Book) {
         setSelected(book);
+        if (book.languages?.length && !book.languages.includes(bookLanguage)) setBookLanguage(book.languages[0]);
+        if (book.styles?.length && !book.styles.includes(style)) setStyle(book.styles[0]);
         setDraft(null);
         setJob(null);
         setStep(0);

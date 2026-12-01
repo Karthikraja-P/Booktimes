@@ -24,7 +24,7 @@ def owned(repo, key, owner, kind=None):
 
 
 def create_draft(repo, owner, payload):
-    book = get_book(payload.get("book_id"))
+    book = get_book(payload.get("book_id"), repo)
     if not book or not book["available"]:
         raise RuleError("BOOK_UNAVAILABLE",
                         "This book is not ready for personalization.")
