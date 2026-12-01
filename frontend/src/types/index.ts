@@ -1,4 +1,5 @@
 export type Book = {
+    prices?: Record<string,number>;
     languages?: ("en" | "ta")[];
     styles?: string[];
     cover_asset_id?: string | null;

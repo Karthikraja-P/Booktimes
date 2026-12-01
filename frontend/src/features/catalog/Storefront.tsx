@@ -1,5 +1,7 @@
 "use client";
 import type { BooktimesState } from "../personalization/useBooktimes";
+import Link from "next/link";
+import { BookCard } from "./BookCard";
 import { Cover } from "../../components/BookCover";
 import { TrustStrip } from "./TrustStrip";
 import { categoryLabel } from "./CategoryList";
@@ -16,8 +18,8 @@ export function Storefront(state: BooktimesState) {
         <div className="hero-art"><div className="orbit"/><span className="art-spark">✧</span><div className="hero-back-book">a little<br />wonder<br /><span>☾</span></div>{books[0] ? <div className="hero-front-book"><Cover book={books[0]} name="Aarav" large/></div> : <div className="cover peach large"><strong>My ABC Adventure</strong><span className="cover-symbol">Aa</span></div>}<span className="art-flower">✿</span></div>
       </section>
       <TrustStrip/>
-      <section id="stories" className="section stories"><div className="section-heading"><div><span className="eyebrow">THEIR NEXT FAVOURITE BOOK</span><h2>{"Little books. Lasting memories."}</h2></div><button className="text-button" onClick={() => selectCategory("all")}>Explore all stories ↗</button></div><p className="category-results" role="status">{category ? categoryLabel(category) : "All books"} · {visibleBooks.length} {visibleBooks.length === 1 ? "book" : "books"}</p>
-        <div className="book-grid">{visibleBooks.map(book => <article className="book-card" key={book.id}><div className={`book-stage ${book.color}`}><span className="book-badge">{book.available ? "Try personalization" : "In the story studio"}</span><Cover book={book}/></div><div className="book-meta"><span>Ages {book.age}</span><span>English · தமிழ்</span></div><h3>{book.title}</h3><p>{book.description}</p><button className={book.available ? "book-action" : "book-action muted"} disabled={!book.available || !ready} onClick={() => choose(book)}>{book.available ? "Make it theirs" : "Coming soon"} <span>↗</span></button></article>)}</div>
+      <section id="stories" className="section stories"><div className="section-heading"><div><span className="eyebrow">THEIR NEXT FAVOURITE BOOK</span><h2>{"Little books. Lasting memories."}</h2></div><Link className="text-button" href="/stories">Explore all stories ↗</Link></div><p className="category-results" role="status">{category ? categoryLabel(category) : "All books"} · {visibleBooks.length} {visibleBooks.length === 1 ? "book" : "books"}</p>
+        <div className="book-grid">{visibleBooks.map(book=><BookCard key={book.id} book={book} ready={ready} onChoose={choose}/>)}</div>
         {books.length > 0 && !visibleBooks.length && <p>No books in this category yet. <button className="text-button" onClick={()=>selectCategory("all")}>View all books</button></p>}
         {!books.length && !error && <p role="status">Opening the story shelf…</p>}
       </section>
