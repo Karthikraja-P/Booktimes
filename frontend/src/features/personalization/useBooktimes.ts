@@ -24,6 +24,9 @@ export function useBooktimes() {
             setBooks(catalog.books);
             setCollections(catalog.collections);
             setReady(true);
+            if (new URLSearchParams(window.location.search).get("view") === "saved") {
+                api<Draft[]>("/personalizations").then(items => {if(active){setSaved(items);setView("saved");}}).catch(e=>{if(active)setError(e.message);});
+            }
         } })
             .catch(e => { if (active)
             setError(e.message); });

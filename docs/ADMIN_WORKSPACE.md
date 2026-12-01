@@ -23,7 +23,7 @@ PhonePe and Shiprocket adapters fail closed when configuration is absent. Config
 
 Templates and personalized pages must be supplied by the studio. Tamil text must already be rendered into the artwork; the website interface remains English. PDFs use supplied raster artwork, template trim/bleed boxes, and resolution checks. The synchronous Lambda renderer accepts up to 80 pages and 20 MB combined artwork with an 18-second processing budget; larger books need background rendering. Uploads accept JPEG/PNG up to 4 MB each and normalize to at most 4096 pixels.
 
-Customer access currently uses the existing seven-day browser session. Durable customer accounts, per-employee roles, retention tooling, background rendering and production printing proof checks remain launch work. Paid or shipped orders cannot be removed using customer self-service deletion.
+Customer email/password accounts are available with revocable seven-day sessions; signing in restores account stories across browsers. See `CUSTOMER_ACCOUNTS.md`. Email verification/recovery, per-employee roles, retention tooling, background rendering and production printing proof checks remain launch work. Paid or shipped orders cannot be removed using customer self-service deletion.
 
 ## Verification
 
