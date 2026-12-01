@@ -1,3 +1,4 @@
+param([string]$ApiBaseUrl = '')
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
 Push-Location (Join-Path $projectRoot 'frontend')
@@ -6,8 +7,10 @@ try {
         npm ci
         if ($LASTEXITCODE -ne 0) { throw 'Frontend dependency installation failed.' }
     }
-    # Preserve an AWS API URL supplied by the operator or frontend/.env.local.
-    if (-not $env:INTERNAL_API_URL -and -not (Test-Path -LiteralPath '.env.local')) {
+    # An explicit operator argument takes precedence over environment defaults.
+    if ($ApiBaseUrl) {
+        $env:INTERNAL_API_URL = $ApiBaseUrl.TrimEnd('/')
+    } elseif (-not $env:INTERNAL_API_URL -and -not (Test-Path -LiteralPath '.env.local')) {
         $env:INTERNAL_API_URL = 'http://127.0.0.1:8001'
     }
     npm run dev -- --hostname 127.0.0.1
