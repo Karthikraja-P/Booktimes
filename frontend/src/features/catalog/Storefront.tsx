@@ -2,7 +2,7 @@
 import type { BooktimesState } from "../personalization/useBooktimes";
 import { Cover } from "../../components/BookCover";
 import { TrustStrip } from "./TrustStrip";
-import { CategoryList, categoryLabel } from "./CategoryList";
+import { categoryLabel } from "./CategoryList";
 export function Storefront(state: BooktimesState) {
     const { books, collections, filter, setFilter, name, photo, error, ready, choose, approve } = state;
     const visibleBooks = books.filter(book => filter === "all" || book.collection === filter);
@@ -12,7 +12,6 @@ export function Storefront(state: BooktimesState) {
         requestAnimationFrame(()=>document.getElementById("stories")?.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",block:"start"}));
     }
     return <main>
-      <CategoryList collections={collections} books={books} filter={filter} onSelect={selectCategory}/>
       <section className="hero"><div className="hero-copy"><span className="eyebrow"><i /> {"FOR THE LITTLE ONE WHO MEANS THE WORLD"}</span><h1>Your little one.<br />Their very own<br /><em>big story.</em><span className="drawn-star">✳</span></h1><p>{"Turn their name, face, and wonderful little personality into a book they’ll want to read again. And again."}</p><a className="primary" href="#stories">{"Find their story"} <span>↗</span></a></div>
         <div className="hero-art"><div className="orbit"/><span className="art-spark">✧</span><div className="hero-back-book">a little<br />wonder<br /><span>☾</span></div>{books[0] ? <div className="hero-front-book"><Cover book={books[0]} name="Aarav" large/></div> : <div className="cover peach large"><strong>My ABC Adventure</strong><span className="cover-symbol">Aa</span></div>}<span className="art-flower">✿</span></div>
       </section>
