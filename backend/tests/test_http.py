@@ -16,9 +16,9 @@ class HttpFlow(unittest.TestCase):
         from fastapi.testclient import TestClient
         from PIL import Image
         from app.main import app
-        with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ, {"SQLITE_PATH": f"{temp}/db.sqlite3", "ASSET_ROOT": f"{temp}/assets", "ADMIN_TOKEN": "a"*40, "APP_ORIGIN": "http://localhost:3000"}):
+        with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ, {"SQLITE_PATH": f"{temp}/db.sqlite3", "ASSET_ROOT": f"{temp}/assets", "ADMIN_TOKEN": "a"*40, "APP_ORIGIN": "http://localhost:3001"}):
             with TestClient(app) as client:
-                origin = {"Origin": "http://localhost:3000"}
+                origin = {"Origin": "http://localhost:3001"}
                 studio = {**origin, "Authorization": "Bearer "+"a"*40}
                 self.assertEqual(client.post("/api/session").status_code, 403)
                 self.assertEqual(client.post(

@@ -21,7 +21,7 @@ def register_http_handlers(app):
     async def boundaries(request, call_next):
         # State-changing browser requests must originate from our own frontend.
         if request.method not in ("GET", "HEAD", "OPTIONS"):
-            if request.headers.get("origin") != os.getenv("APP_ORIGIN", "http://localhost:3000"):
+            if request.headers.get("origin") != os.getenv("APP_ORIGIN", "http://localhost:3001"):
                 return JSONResponse({"message": "Request origin is not allowed."}, status_code=403)
             if request.headers.get("content-length", "0").isdigit() and int(request.headers.get("content-length", "0")) > MAX_BYTES + 65536:
                 return JSONResponse({"message": "Choose a file under 8 MB."}, status_code=413)

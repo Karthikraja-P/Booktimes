@@ -28,9 +28,9 @@ cp .env.example .env
 docker compose up --build
 ```
 
-Open http://localhost:3000. The private studio is at http://localhost:3000/studio. The API is accessible only inside the Compose network. Local uploads and SQLite live in the persistent `booktimes-data` volume; neither is in a public frontend directory.
+Open http://localhost:3001. The private studio is at http://localhost:3001/studio. The API is accessible only inside the Compose network. Local uploads and SQLite live in the persistent `booktimes-data` volume; neither is in a public frontend directory.
 
-For separate development: Python 3.12+, Node 24; install `backend/requirements-dev.txt` into a virtual environment, run `uvicorn app.main:app --reload` from `backend`, and `npm install && npm run dev` from `frontend`. Set backend environment variables from `.env`; for this setup use local `SQLITE_PATH`/`ASSET_ROOT` and frontend `INTERNAL_API_URL=http://127.0.0.1:8000`. Environment variables must be loaded by your shell/process manager; this app does not auto-read `.env` outside Compose.
+For separate development: Python 3.12+, Node 24; install `backend/requirements-dev.txt` into a virtual environment, run `uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload` from `backend`, and `npm install && npm run dev` from `frontend`. Set backend environment variables from `.env`; for this setup use local `SQLITE_PATH`/`ASSET_ROOT` and frontend `INTERNAL_API_URL=http://127.0.0.1:8001`. Environment variables must be loaded by your shell/process manager; this app does not auto-read `.env` outside Compose.
 
 ## What is implemented
 

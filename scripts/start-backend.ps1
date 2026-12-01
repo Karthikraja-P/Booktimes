@@ -10,8 +10,8 @@ try {
     }
     & $pythonPath -m pip install -r requirements-dev.txt
     if ($LASTEXITCODE -ne 0) { throw 'Backend dependency installation failed.' }
-    if (-not $env:APP_ORIGIN) { $env:APP_ORIGIN = 'http://localhost:3000' }
-    & $pythonPath -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+    if (-not $env:APP_ORIGIN) { $env:APP_ORIGIN = 'http://localhost:3001' }
+    & $pythonPath -m uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload
     if ($LASTEXITCODE -ne 0) { throw 'Backend failed to start.' }
 } finally {
     Pop-Location
