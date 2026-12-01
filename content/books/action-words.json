@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "design": {
+    "trim_mm": [
+      210,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 12,
+    "artwork_size_px_300dpi": [
+      2552,
+      2552
+    ],
+    "binding": "TBD with printer; page counts are editorial targets, not imposed print files",
+    "text": "Editable separate text layer; never rely on generated text inside images",
+    "style": "Semi-realistic soft storybook illustration; same approved child identity throughout each separate book",
+    "personalization": [
+      "child display name",
+      "approved reference photo/identity",
+      "pronouns where needed",
+      "dedication",
+      "book language"
+    ],
+    "status": "Design draft; no child photo supplied; visual examples use a fictional sample child; not published to customer catalogue"
+  },
+  "id": "action-words",
+  "topic": "Action words",
+  "age": "2–5",
+  "palette": {
+    "background": "#FFF4EB",
+    "accent": "#BE7454",
+    "secondary": "#D9E7D6"
+  },
+  "editions": {
+    "en": {
+      "title": "Look What I Can Do!",
+      "cover_title": "{name}’s Look What I Can Do!",
+      "interior_page_count": 32,
+      "pages": [
+        {
+          "kind": "title",
+          "label": "Look What I Can Do!",
+          "sentence": "A little book, starring {name}.",
+          "activity": "Say your name.",
+          "scene": "Approved child portrait; clear face; no secondary child.",
+          "number": 1
+        },
+        {
+          "kind": "dedication",
+          "label": "Made for you",
+          "sentence": "{dedication}",
+          "activity": "Read together.",
+          "scene": "Small approved child portrait and generous blank dedication space.",
+          "number": 2
+        },
+        {
+          "kind": "concept",
+          "label": "Walk",
+          "sentence": "I walk along the path.",
+          "activity": "Can you show this action?",
+          "scene": "Walking on a clear flat garden path.",
+          "number": 3
+        },
+        {
+          "kind": "concept",
+          "label": "Run",
+          "sentence": "I run on the grass.",
+          "activity": "Can you show this action?",
+          "scene": "Running on clear grass, no obstacles.",
+          "number": 4
+        },
+        {
+          "kind": "concept",
+          "label": "Jump",
+          "sentence": "I jump with both feet.",
+          "activity": "Can you show this action?",
+          "scene": "Small two-foot jump, clear level ground.",
+          "number": 5
+        },
+        {
+          "kind": "concept",
+          "label": "Hop",
+          "sentence": "I hop on one foot.",
+          "activity": "Can you show this action?",
+          "scene": "One-foot hop; adapt to actual child mobility.",
+          "number": 6
+        },
+        {
+          "kind": "concept",
+          "label": "Clap",
+          "sentence": "I clap my hands.",
+          "activity": "Can you show this action?",
+          "scene": "Two hands meeting, correct fingers.",
+          "number": 7
+        },
+        {
+          "kind": "concept",
+          "label": "Wave",
+          "sentence": "I wave hello.",
+          "activity": "Can you show this action?",
+          "scene": "Wave one clear open hand.",
+          "number": 8
+        },
+        {
+          "kind": "concept",
+          "label": "Sit",
+          "sentence": "I sit on my chair.",
+          "activity": "Can you show this action?",
+          "scene": "Seated securely on low child chair.",
+          "number": 9
+        },
+        {
+          "kind": "concept",
+          "label": "Stand",
+          "sentence": "I stand beside my chair.",
+          "activity": "Can you show this action?",
+          "scene": "Standing on floor, not on furniture.",
+          "number": 10
+        },
+        {
+          "kind": "concept",
+          "label": "Eat",
+          "sentence": "I eat my snack.",
+          "activity": "Can you show this action?",
+          "scene": "Seated with age-appropriate caregiver-approved food.",
+          "number": 11
+        },
+        {
+          "kind": "concept",
+          "label": "Drink",
+          "sentence": "I drink some water.",
+          "activity": "Can you show this action?",
+          "scene": "Seated with small water cup.",
+          "number": 12
+        },
+        {
+          "kind": "concept",
+          "label": "Wash",
+          "sentence": "I wash my hands.",
+          "activity": "Can you show this action?",
+          "scene": "Hands at low sink, clothed, adult nearby.",
+          "number": 13
+        },
+        {
+          "kind": "concept",
+          "label": "Brush",
+          "sentence": "I brush my teeth.",
+          "activity": "Can you show this action?",
+          "scene": "Age-appropriate toothbrush with adult help.",
+          "number": 14
+        },
+        {
+          "kind": "concept",
+          "label": "Read",
+          "sentence": "I read my book.",
+          "activity": "Can you show this action?",
+          "scene": "Seated looking at open book.",
+          "number": 15
+        },
+        {
+          "kind": "concept",
+          "label": "Draw",
+          "sentence": "I draw a flower.",
+          "activity": "Can you show this action?",
+          "scene": "Large crayon, simple flower drawing.",
+          "number": 16
+        },
+        {
+          "kind": "concept",
+          "label": "Write",
+          "sentence": "I write my name.",
+          "activity": "Can you show this action?",
+          "scene": "Thick pencil; name added as exact text later.",
+          "number": 17
+        },
+        {
+          "kind": "concept",
+          "label": "Sing",
+          "sentence": "I sing a song.",
+          "activity": "Can you show this action?",
+          "scene": "Singing gently with adult; no loud headphones.",
+          "number": 18
+        },
+        {
+          "kind": "concept",
+          "label": "Dance",
+          "sentence": "I dance to the music.",
+          "activity": "Can you show this action?",
+          "scene": "Simple dance pose on clear floor.",
+          "number": 19
+        },
+        {
+          "kind": "concept",
+          "label": "Throw",
+          "sentence": "I throw a soft ball.",
+          "activity": "Can you show this action?",
+          "scene": "Underarm throw away from people and glass.",
+          "number": 20
+        },
+        {
+          "kind": "concept",
+          "label": "Catch",
+          "sentence": "I catch a soft ball.",
+          "activity": "Can you show this action?",
+          "scene": "Large soft ball at waist height.",
+          "number": 21
+        },
+        {
+          "kind": "concept",
+          "label": "Kick",
+          "sentence": "I kick the ball.",
+          "activity": "Can you show this action?",
+          "scene": "Kick soft ball in clear grass.",
+          "number": 22
+        },
+        {
+          "kind": "concept",
+          "label": "Push",
+          "sentence": "I push my toy cart.",
+          "activity": "Can you show this action?",
+          "scene": "Stable small toy cart on level floor.",
+          "number": 23
+        },
+        {
+          "kind": "concept",
+          "label": "Pull",
+          "sentence": "I pull my toy wagon.",
+          "activity": "Can you show this action?",
+          "scene": "Short handle, not cord loop near neck.",
+          "number": 24
+        },
+        {
+          "kind": "concept",
+          "label": "Open",
+          "sentence": "I open my book.",
+          "activity": "Can you show this action?",
+          "scene": "Opening softcover book; no pinching door.",
+          "number": 25
+        },
+        {
+          "kind": "concept",
+          "label": "Close",
+          "sentence": "I close my book.",
+          "activity": "Can you show this action?",
+          "scene": "Closing softcover book gently.",
+          "number": 26
+        },
+        {
+          "kind": "review",
+          "label": "Move with me",
+          "sentence": "Walk, clap, and wave.",
+          "activity": "Try one action at a time.",
+          "scene": "Three small panels of the same child; do not blend limbs.",
+          "number": 27
+        },
+        {
+          "kind": "review",
+          "label": "Match the action",
+          "sentence": "I can match a word to a picture.",
+          "activity": "Find read, draw, and sing.",
+          "scene": "Three simple action panels, with exact labels added later.",
+          "number": 28
+        },
+        {
+          "kind": "review",
+          "label": "My action game",
+          "sentence": "I choose an action for us to try.",
+          "activity": "Let a grown-up guess your action.",
+          "scene": "Child and adult play a gentle guessing game.",
+          "number": 29
+        },
+        {
+          "kind": "celebration",
+          "label": "Look what I learned!",
+          "sentence": "Well done, {name}!",
+          "activity": "Choose your favourite page.",
+          "scene": "Approved child holding a simple celebration card. No achievement scores.",
+          "number": 30
+        },
+        {
+          "kind": "closing",
+          "label": "See you next time",
+          "sentence": "There is more to discover.",
+          "activity": "What shall we explore next?",
+          "scene": "Child waving beside this book; same clothing and identity.",
+          "number": 31
+        },
+        {
+          "kind": "imprint",
+          "label": "Booktimes",
+          "sentence": "A personalized learning book.",
+          "activity": "Read with a grown-up.",
+          "scene": "Small decorative motif only. Copyright/imprint details to be supplied before publication.",
+          "number": 32
+        }
+      ]
+    },
+    "ta": {
+      "title": "நான் செய்வதைப் பார்!",
+      "cover_title": "{name} — நான் செய்வதைப் பார்!",
+      "interior_page_count": 32,
+      "pages": [
+        {
+          "kind": "title",
+          "label": "நான் செய்வதைப் பார்!",
+          "sentence": "{name} இடம்பெறும் ஒரு சிறிய புத்தகம்.",
+          "activity": "உன் பெயரைச் சொல்.",
+          "scene": "Approved child portrait; clear face; no secondary child.",
+          "number": 1
+        },
+        {
+          "kind": "dedication",
+          "label": "உனக்காக",
+          "sentence": "{dedication}",
+          "activity": "சேர்ந்து படிப்போம்.",
+          "scene": "Small approved child portrait and generous blank dedication space.",
+          "number": 2
+        },
+        {
+          "kind": "concept",
+          "label": "நட",
+          "sentence": "நான் பாதையில் நடக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Walking on a clear flat garden path.",
+          "number": 3
+        },
+        {
+          "kind": "concept",
+          "label": "ஓடு",
+          "sentence": "நான் புல்வெளியில் ஓடுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Running on clear grass, no obstacles.",
+          "number": 4
+        },
+        {
+          "kind": "concept",
+          "label": "குதி",
+          "sentence": "நான் இரண்டு கால்களாலும் குதிக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Small two-foot jump, clear level ground.",
+          "number": 5
+        },
+        {
+          "kind": "concept",
+          "label": "ஒற்றைக் காலில் குதி",
+          "sentence": "நான் ஒற்றைக் காலில் குதிக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "One-foot hop; adapt to actual child mobility.",
+          "number": 6
+        },
+        {
+          "kind": "concept",
+          "label": "கைதட்டு",
+          "sentence": "நான் கைதட்டுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Two hands meeting, correct fingers.",
+          "number": 7
+        },
+        {
+          "kind": "concept",
+          "label": "கையசை",
+          "sentence": "நான் கையசைக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Wave one clear open hand.",
+          "number": 8
+        },
+        {
+          "kind": "concept",
+          "label": "உட்கார்",
+          "sentence": "நான் நாற்காலியில் உட்காருகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Seated securely on low child chair.",
+          "number": 9
+        },
+        {
+          "kind": "concept",
+          "label": "நில்",
+          "sentence": "நான் நாற்காலியின் அருகில் நிற்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Standing on floor, not on furniture.",
+          "number": 10
+        },
+        {
+          "kind": "concept",
+          "label": "சாப்பிடு",
+          "sentence": "நான் சிற்றுண்டி சாப்பிடுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Seated with age-appropriate caregiver-approved food.",
+          "number": 11
+        },
+        {
+          "kind": "concept",
+          "label": "குடி",
+          "sentence": "நான் தண்ணீர் குடிக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Seated with small water cup.",
+          "number": 12
+        },
+        {
+          "kind": "concept",
+          "label": "கழுவு",
+          "sentence": "நான் கைகளைக் கழுவுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Hands at low sink, clothed, adult nearby.",
+          "number": 13
+        },
+        {
+          "kind": "concept",
+          "label": "பல் துலக்கு",
+          "sentence": "நான் பல் துலக்குகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Age-appropriate toothbrush with adult help.",
+          "number": 14
+        },
+        {
+          "kind": "concept",
+          "label": "படி",
+          "sentence": "நான் புத்தகம் படிக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Seated looking at open book.",
+          "number": 15
+        },
+        {
+          "kind": "concept",
+          "label": "வரை",
+          "sentence": "நான் மலர் வரைகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Large crayon, simple flower drawing.",
+          "number": 16
+        },
+        {
+          "kind": "concept",
+          "label": "எழுது",
+          "sentence": "நான் என் பெயரை எழுதுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Thick pencil; name added as exact text later.",
+          "number": 17
+        },
+        {
+          "kind": "concept",
+          "label": "பாடு",
+          "sentence": "நான் பாடல் பாடுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Singing gently with adult; no loud headphones.",
+          "number": 18
+        },
+        {
+          "kind": "concept",
+          "label": "நடனமாடு",
+          "sentence": "நான் இசைக்கேற்ப நடனமாடுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Simple dance pose on clear floor.",
+          "number": 19
+        },
+        {
+          "kind": "concept",
+          "label": "எறி",
+          "sentence": "நான் மென்மையான பந்தை எறிகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Underarm throw away from people and glass.",
+          "number": 20
+        },
+        {
+          "kind": "concept",
+          "label": "பிடி",
+          "sentence": "நான் மென்மையான பந்தைப் பிடிக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Large soft ball at waist height.",
+          "number": 21
+        },
+        {
+          "kind": "concept",
+          "label": "உதை",
+          "sentence": "நான் பந்தை உதைக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Kick soft ball in clear grass.",
+          "number": 22
+        },
+        {
+          "kind": "concept",
+          "label": "தள்ளு",
+          "sentence": "நான் பொம்மை வண்டியைத் தள்ளுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Stable small toy cart on level floor.",
+          "number": 23
+        },
+        {
+          "kind": "concept",
+          "label": "இழு",
+          "sentence": "நான் பொம்மை வண்டியை இழுக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Short handle, not cord loop near neck.",
+          "number": 24
+        },
+        {
+          "kind": "concept",
+          "label": "திற",
+          "sentence": "நான் புத்தகத்தைத் திறக்கிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Opening softcover book; no pinching door.",
+          "number": 25
+        },
+        {
+          "kind": "concept",
+          "label": "மூடு",
+          "sentence": "நான் புத்தகத்தை மூடுகிறேன்.",
+          "activity": "இந்தச் செயலைச் செய்து காட்டு.",
+          "scene": "Closing softcover book gently.",
+          "number": 26
+        },
+        {
+          "kind": "review",
+          "label": "என்னுடன் செய்",
+          "sentence": "நடப்போம், கைதட்டுவோம், கையசைப்போம்.",
+          "activity": "ஒவ்வொரு செயலாகச் செய்.",
+          "scene": "Three separate child action panels.",
+          "number": 27
+        },
+        {
+          "kind": "review",
+          "label": "செயலைப் பொருத்து",
+          "sentence": "சொல்லையும் படத்தையும் பொருத்தலாம்.",
+          "activity": "படி, வரை, பாடு ஆகியவற்றைக் கண்டுபிடி.",
+          "scene": "Three picture panels with separate exact Tamil labels.",
+          "number": 28
+        },
+        {
+          "kind": "review",
+          "label": "என் செயல் விளையாட்டு",
+          "sentence": "நாம் செய்ய ஒரு செயலைத் தேர்ந்தெடுக்கிறேன்.",
+          "activity": "நீ செய்யும் செயலைப் பெரியவர் கண்டுபிடிக்கட்டும்.",
+          "scene": "Child and adult guessing actions.",
+          "number": 29
+        },
+        {
+          "kind": "celebration",
+          "label": "நான் கற்றுக்கொண்டேன்!",
+          "sentence": "வாழ்த்துகள், {name}!",
+          "activity": "உனக்குப் பிடித்த பக்கத்தைத் தேர்ந்தெடு.",
+          "scene": "Approved child holding a simple celebration card. No achievement scores.",
+          "number": 30
+        },
+        {
+          "kind": "closing",
+          "label": "மீண்டும் சந்திப்போம்",
+          "sentence": "இன்னும் நிறைய கற்றுக்கொள்ளலாம்.",
+          "activity": "அடுத்து எதைப் பற்றிக் கற்கலாம்?",
+          "scene": "Child waving beside this book; same clothing and identity.",
+          "number": 31
+        },
+        {
+          "kind": "imprint",
+          "label": "புக்டைம்ஸ்",
+          "sentence": "ஒரு தனிப்பயன் கற்றல் புத்தகம்.",
+          "activity": "பெரியவருடன் சேர்ந்து படி.",
+          "scene": "Small decorative motif only. Copyright/imprint details to be supplied before publication.",
+          "number": 32
+        }
+      ]
+    }
+  }
+}

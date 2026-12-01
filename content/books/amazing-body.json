@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "design": {
+    "trim_mm": [
+      210,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 12,
+    "artwork_size_px_300dpi": [
+      2552,
+      2552
+    ],
+    "binding": "TBD with printer; page counts are editorial targets, not imposed print files",
+    "text": "Editable separate text layer; never rely on generated text inside images",
+    "style": "Semi-realistic soft storybook illustration; same approved child identity throughout each separate book",
+    "personalization": [
+      "child display name",
+      "approved reference photo/identity",
+      "pronouns where needed",
+      "dedication",
+      "book language"
+    ],
+    "status": "Design draft; no child photo supplied; visual examples use a fictional sample child; not published to customer catalogue"
+  },
+  "id": "amazing-body",
+  "topic": "Body parts",
+  "age": "2–5",
+  "palette": {
+    "background": "#F2F6FA",
+    "accent": "#617F91",
+    "secondary": "#F0D7BC"
+  },
+  "editions": {
+    "en": {
+      "title": "My Amazing Body",
+      "cover_title": "{name}’s My Amazing Body",
+      "interior_page_count": 32,
+      "pages": [
+        {
+          "kind": "title",
+          "label": "My Amazing Body",
+          "sentence": "A little book, starring {name}.",
+          "activity": "Say your name.",
+          "scene": "Approved child portrait; clear face; no secondary child.",
+          "number": 1
+        },
+        {
+          "kind": "dedication",
+          "label": "Made for you",
+          "sentence": "{dedication}",
+          "activity": "Read together.",
+          "scene": "Small approved child portrait and generous blank dedication space.",
+          "number": 2
+        },
+        {
+          "kind": "concept",
+          "label": "Hair",
+          "sentence": "This is my hair.",
+          "activity": "Can you point to it?",
+          "scene": "Child lightly touching own hair; preserve real hairstyle.",
+          "number": 3
+        },
+        {
+          "kind": "concept",
+          "label": "Head",
+          "sentence": "This is my head.",
+          "activity": "Can you point to it?",
+          "scene": "Child points to head from side; no hand obscures face.",
+          "number": 4
+        },
+        {
+          "kind": "concept",
+          "label": "Eyes",
+          "sentence": "These are my eyes.",
+          "activity": "Can you point to it?",
+          "scene": "Face close-up; point near eyes, never press them.",
+          "number": 5
+        },
+        {
+          "kind": "concept",
+          "label": "Ears",
+          "sentence": "These are my ears.",
+          "activity": "Can you point to it?",
+          "scene": "Three-quarter portrait, natural ears, preserve hearing aids if used.",
+          "number": 6
+        },
+        {
+          "kind": "concept",
+          "label": "Nose",
+          "sentence": "This is my nose.",
+          "activity": "Can you point to it?",
+          "scene": "Child points beside nose.",
+          "number": 7
+        },
+        {
+          "kind": "concept",
+          "label": "Mouth",
+          "sentence": "This is my mouth.",
+          "activity": "Can you point to it?",
+          "scene": "Smiling face; gesture below mouth.",
+          "number": 8
+        },
+        {
+          "kind": "concept",
+          "label": "Teeth",
+          "sentence": "These are my teeth.",
+          "activity": "Can you point to it?",
+          "scene": "Natural smile, age-appropriate teeth.",
+          "number": 9
+        },
+        {
+          "kind": "concept",
+          "label": "Tongue",
+          "sentence": "This is my tongue.",
+          "activity": "Can you point to it?",
+          "scene": "Small playful tongue out; no food or instruments.",
+          "number": 10
+        },
+        {
+          "kind": "concept",
+          "label": "Neck",
+          "sentence": "This is my neck.",
+          "activity": "Can you point to it?",
+          "scene": "Fully clothed child gently gestures beside neck, never gripping.",
+          "number": 11
+        },
+        {
+          "kind": "concept",
+          "label": "Shoulders",
+          "sentence": "These are my shoulders.",
+          "activity": "Can you point to it?",
+          "scene": "Hands resting lightly on clothed shoulders.",
+          "number": 12
+        },
+        {
+          "kind": "concept",
+          "label": "Arms",
+          "sentence": "These are my arms.",
+          "activity": "Can you point to it?",
+          "scene": "Arms out slightly; highlight shoulder-to-wrist region.",
+          "number": 13
+        },
+        {
+          "kind": "concept",
+          "label": "Elbows",
+          "sentence": "These are my elbows.",
+          "activity": "Can you point to it?",
+          "scene": "One bent elbow, clear joint position.",
+          "number": 14
+        },
+        {
+          "kind": "concept",
+          "label": "Wrists",
+          "sentence": "These are my wrists.",
+          "activity": "Can you point to it?",
+          "scene": "Point at wrist, not palm.",
+          "number": 15
+        },
+        {
+          "kind": "concept",
+          "label": "Hands",
+          "sentence": "These are my hands.",
+          "activity": "Can you point to it?",
+          "scene": "Both complete hands visible, anatomically correct.",
+          "number": 16
+        },
+        {
+          "kind": "concept",
+          "label": "Palms",
+          "sentence": "These are my palms.",
+          "activity": "Can you point to it?",
+          "scene": "Open palms toward viewer.",
+          "number": 17
+        },
+        {
+          "kind": "concept",
+          "label": "Fingers",
+          "sentence": "These are my fingers.",
+          "activity": "Can you point to it?",
+          "scene": "Five digits per hand, no fused or extra digits.",
+          "number": 18
+        },
+        {
+          "kind": "concept",
+          "label": "Thumb",
+          "sentence": "This is my thumb.",
+          "activity": "Can you point to it?",
+          "scene": "One raised thumb, thumb clearly distinguished from fingers.",
+          "number": 19
+        },
+        {
+          "kind": "concept",
+          "label": "Chest",
+          "sentence": "This is my chest.",
+          "activity": "Can you point to it?",
+          "scene": "Point to upper chest over t-shirt; no undressing.",
+          "number": 20
+        },
+        {
+          "kind": "concept",
+          "label": "Tummy",
+          "sentence": "This is my tummy.",
+          "activity": "Can you point to it?",
+          "scene": "Child rests hand on tummy over t-shirt.",
+          "number": 21
+        },
+        {
+          "kind": "concept",
+          "label": "Back",
+          "sentence": "This is my back.",
+          "activity": "Can you point to it?",
+          "scene": "Clothed back view with recognizable three-quarter face.",
+          "number": 22
+        },
+        {
+          "kind": "concept",
+          "label": "Legs",
+          "sentence": "These are my legs.",
+          "activity": "Can you point to it?",
+          "scene": "Full legs visible in simple shorts/trousers, no distorted joints.",
+          "number": 23
+        },
+        {
+          "kind": "concept",
+          "label": "Knees",
+          "sentence": "These are my knees.",
+          "activity": "Can you point to it?",
+          "scene": "Child seated pointing at knees.",
+          "number": 24
+        },
+        {
+          "kind": "concept",
+          "label": "Ankles",
+          "sentence": "These are my ankles.",
+          "activity": "Can you point to it?",
+          "scene": "Child seated, points to ankle above foot.",
+          "number": 25
+        },
+        {
+          "kind": "concept",
+          "label": "Feet",
+          "sentence": "These are my feet.",
+          "activity": "Can you point to it?",
+          "scene": "Child seated on clean mat, both feet visible.",
+          "number": 26
+        },
+        {
+          "kind": "concept",
+          "label": "Toes",
+          "sentence": "These are my toes.",
+          "activity": "Can you point to it?",
+          "scene": "Child seated, five toes per foot, no body distortion.",
+          "number": 27
+        },
+        {
+          "kind": "review",
+          "label": "Point and name",
+          "sentence": "I can name parts of my body.",
+          "activity": "Find your head, hands, knees, and feet.",
+          "scene": "Fully clothed child, four clear numbered callouts; no crossing lines.",
+          "number": 28
+        },
+        {
+          "kind": "review",
+          "label": "My body belongs to me",
+          "sentence": "I can say no to touch I do not want.",
+          "activity": "Tell a trusted grown-up if a touch worries you.",
+          "scene": "Child using open stop gesture beside a trusted caregiver; reassuring, not frightening.",
+          "number": 29
+        },
+        {
+          "kind": "celebration",
+          "label": "Look what I learned!",
+          "sentence": "Well done, {name}!",
+          "activity": "Choose your favourite page.",
+          "scene": "Approved child holding a simple celebration card. No achievement scores.",
+          "number": 30
+        },
+        {
+          "kind": "closing",
+          "label": "See you next time",
+          "sentence": "There is more to discover.",
+          "activity": "What shall we explore next?",
+          "scene": "Child waving beside this book; same clothing and identity.",
+          "number": 31
+        },
+        {
+          "kind": "imprint",
+          "label": "Booktimes",
+          "sentence": "A personalized learning book.",
+          "activity": "Read with a grown-up.",
+          "scene": "Small decorative motif only. Copyright/imprint details to be supplied before publication.",
+          "number": 32
+        }
+      ]
+    },
+    "ta": {
+      "title": "என் அற்புதமான உடல்",
+      "cover_title": "{name} — என் அற்புதமான உடல்",
+      "interior_page_count": 32,
+      "pages": [
+        {
+          "kind": "title",
+          "label": "என் அற்புதமான உடல்",
+          "sentence": "{name} இடம்பெறும் ஒரு சிறிய புத்தகம்.",
+          "activity": "உன் பெயரைச் சொல்.",
+          "scene": "Approved child portrait; clear face; no secondary child.",
+          "number": 1
+        },
+        {
+          "kind": "dedication",
+          "label": "உனக்காக",
+          "sentence": "{dedication}",
+          "activity": "சேர்ந்து படிப்போம்.",
+          "scene": "Small approved child portrait and generous blank dedication space.",
+          "number": 2
+        },
+        {
+          "kind": "concept",
+          "label": "முடி",
+          "sentence": "இது என் முடி.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Child lightly touching own hair; preserve real hairstyle.",
+          "number": 3
+        },
+        {
+          "kind": "concept",
+          "label": "தலை",
+          "sentence": "இது என் தலை.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Child points to head from side; no hand obscures face.",
+          "number": 4
+        },
+        {
+          "kind": "concept",
+          "label": "கண்கள்",
+          "sentence": "இவை என் கண்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Face close-up; point near eyes, never press them.",
+          "number": 5
+        },
+        {
+          "kind": "concept",
+          "label": "காதுகள்",
+          "sentence": "இவை என் காதுகள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Three-quarter portrait, natural ears, preserve hearing aids if used.",
+          "number": 6
+        },
+        {
+          "kind": "concept",
+          "label": "மூக்கு",
+          "sentence": "இது என் மூக்கு.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Child points beside nose.",
+          "number": 7
+        },
+        {
+          "kind": "concept",
+          "label": "வாய்",
+          "sentence": "இது என் வாய்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Smiling face; gesture below mouth.",
+          "number": 8
+        },
+        {
+          "kind": "concept",
+          "label": "பற்கள்",
+          "sentence": "இவை என் பற்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Natural smile, age-appropriate teeth.",
+          "number": 9
+        },
+        {
+          "kind": "concept",
+          "label": "நாக்கு",
+          "sentence": "இது என் நாக்கு.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Small playful tongue out; no food or instruments.",
+          "number": 10
+        },
+        {
+          "kind": "concept",
+          "label": "கழுத்து",
+          "sentence": "இது என் கழுத்து.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Fully clothed child gently gestures beside neck, never gripping.",
+          "number": 11
+        },
+        {
+          "kind": "concept",
+          "label": "தோள்கள்",
+          "sentence": "இவை என் தோள்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Hands resting lightly on clothed shoulders.",
+          "number": 12
+        },
+        {
+          "kind": "concept",
+          "label": "கைகள்",
+          "sentence": "இவை என் கைகள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Arms out slightly; highlight shoulder-to-wrist region.",
+          "number": 13
+        },
+        {
+          "kind": "concept",
+          "label": "முழங்கைகள்",
+          "sentence": "இவை என் முழங்கைகள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "One bent elbow, clear joint position.",
+          "number": 14
+        },
+        {
+          "kind": "concept",
+          "label": "மணிக்கட்டுகள்",
+          "sentence": "இவை என் மணிக்கட்டுகள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Point at wrist, not palm.",
+          "number": 15
+        },
+        {
+          "kind": "concept",
+          "label": "கைகள்",
+          "sentence": "இவை என் கைகள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Both complete hands visible, anatomically correct.",
+          "number": 16
+        },
+        {
+          "kind": "concept",
+          "label": "உள்ளங்கைகள்",
+          "sentence": "இவை என் உள்ளங்கைகள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Open palms toward viewer.",
+          "number": 17
+        },
+        {
+          "kind": "concept",
+          "label": "கைவிரல்கள்",
+          "sentence": "இவை என் கைவிரல்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Five digits per hand, no fused or extra digits.",
+          "number": 18
+        },
+        {
+          "kind": "concept",
+          "label": "கட்டைவிரல்",
+          "sentence": "இது என் கட்டைவிரல்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "One raised thumb, thumb clearly distinguished from fingers.",
+          "number": 19
+        },
+        {
+          "kind": "concept",
+          "label": "மார்பு",
+          "sentence": "இது என் மார்பு.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Point to upper chest over t-shirt; no undressing.",
+          "number": 20
+        },
+        {
+          "kind": "concept",
+          "label": "வயிறு",
+          "sentence": "இது என் வயிறு.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Child rests hand on tummy over t-shirt.",
+          "number": 21
+        },
+        {
+          "kind": "concept",
+          "label": "முதுகு",
+          "sentence": "இது என் முதுகு.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Clothed back view with recognizable three-quarter face.",
+          "number": 22
+        },
+        {
+          "kind": "concept",
+          "label": "கால்கள்",
+          "sentence": "இவை என் கால்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Full legs visible in simple shorts/trousers, no distorted joints.",
+          "number": 23
+        },
+        {
+          "kind": "concept",
+          "label": "முழங்கால்கள்",
+          "sentence": "இவை என் முழங்கால்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Child seated pointing at knees.",
+          "number": 24
+        },
+        {
+          "kind": "concept",
+          "label": "கணுக்கால்கள்",
+          "sentence": "இவை என் கணுக்கால்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Child seated, points to ankle above foot.",
+          "number": 25
+        },
+        {
+          "kind": "concept",
+          "label": "பாதங்கள்",
+          "sentence": "இவை என் பாதங்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Child seated on clean mat, both feet visible.",
+          "number": 26
+        },
+        {
+          "kind": "concept",
+          "label": "கால் விரல்கள்",
+          "sentence": "இவை என் கால் விரல்கள்.",
+          "activity": "உன் உடலில் சுட்டிக்காட்டு.",
+          "scene": "Child seated, five toes per foot, no body distortion.",
+          "number": 27
+        },
+        {
+          "kind": "review",
+          "label": "சுட்டிக்காட்டிச் சொல்",
+          "sentence": "என் உடல் உறுப்புகளின் பெயர்களைச் சொல்கிறேன்.",
+          "activity": "தலை, கைகள், முழங்கால்கள், பாதங்கள் ஆகியவற்றைக் காட்டு.",
+          "scene": "Clothed child with clearly anchored labels.",
+          "number": 28
+        },
+        {
+          "kind": "review",
+          "label": "என் உடல் எனக்குச் சொந்தம்",
+          "sentence": "எனக்குப் பிடிக்காத தொடுதலுக்கு வேண்டாம் என்று சொல்லலாம்.",
+          "activity": "ஒரு தொடுதல் உனக்குக் கவலை அளித்தால் நம்பிக்கையான பெரியவரிடம் சொல்.",
+          "scene": "Child with calm stop gesture and trusted caregiver.",
+          "number": 29
+        },
+        {
+          "kind": "celebration",
+          "label": "நான் கற்றுக்கொண்டேன்!",
+          "sentence": "வாழ்த்துகள், {name}!",
+          "activity": "உனக்குப் பிடித்த பக்கத்தைத் தேர்ந்தெடு.",
+          "scene": "Approved child holding a simple celebration card. No achievement scores.",
+          "number": 30
+        },
+        {
+          "kind": "closing",
+          "label": "மீண்டும் சந்திப்போம்",
+          "sentence": "இன்னும் நிறைய கற்றுக்கொள்ளலாம்.",
+          "activity": "அடுத்து எதைப் பற்றிக் கற்கலாம்?",
+          "scene": "Child waving beside this book; same clothing and identity.",
+          "number": 31
+        },
+        {
+          "kind": "imprint",
+          "label": "புக்டைம்ஸ்",
+          "sentence": "ஒரு தனிப்பயன் கற்றல் புத்தகம்.",
+          "activity": "பெரியவருடன் சேர்ந்து படி.",
+          "scene": "Small decorative motif only. Copyright/imprint details to be supplied before publication.",
+          "number": 32
+        }
+      ]
+    }
+  }
+}

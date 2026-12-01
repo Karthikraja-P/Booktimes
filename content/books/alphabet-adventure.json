@@ -1,0 +1,771 @@
+{
+  "schema_version": 1,
+  "design": {
+    "trim_mm": [
+      210,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 12,
+    "artwork_size_px_300dpi": [
+      2552,
+      2552
+    ],
+    "binding": "TBD with printer; page counts are editorial targets, not imposed print files",
+    "text": "Editable separate text layer; never rely on generated text inside images",
+    "style": "Semi-realistic soft storybook illustration; same approved child identity throughout each separate book",
+    "personalization": [
+      "child display name",
+      "approved reference photo/identity",
+      "pronouns where needed",
+      "dedication",
+      "book language"
+    ],
+    "status": "Design draft; no child photo supplied; visual examples use a fictional sample child; not published to customer catalogue"
+  },
+  "id": "alphabet-adventure",
+  "topic": "Alphabets",
+  "age": "2–5; Tamil letter recognition with adult support, approximately 4–6",
+  "palette": {
+    "background": "#FFF7E6",
+    "accent": "#B7794A",
+    "secondary": "#DCE7C9"
+  },
+  "editions": {
+    "en": {
+      "title": "My Alphabet Adventure",
+      "cover_title": "{name}’s My Alphabet Adventure",
+      "interior_page_count": 32,
+      "pages": [
+        {
+          "kind": "title",
+          "label": "My Alphabet Adventure",
+          "sentence": "A little book, starring {name}.",
+          "activity": "Say your name.",
+          "scene": "Approved child portrait; clear face; no secondary child.",
+          "number": 1
+        },
+        {
+          "kind": "dedication",
+          "label": "Made for you",
+          "sentence": "{dedication}",
+          "activity": "Read together.",
+          "scene": "Small approved child portrait and generous blank dedication space.",
+          "number": 2
+        },
+        {
+          "kind": "concept",
+          "label": "A a • Apple",
+          "sentence": "I hold a red apple.",
+          "activity": "Can you find A?",
+          "scene": "Child holds one apple, with apple tree far behind.",
+          "letter": "A a",
+          "word": "Apple",
+          "number": 3
+        },
+        {
+          "kind": "concept",
+          "label": "B b • Banana",
+          "sentence": "I peel a banana.",
+          "activity": "Can you find B?",
+          "scene": "Child seated with peeled banana; no eating while running.",
+          "letter": "B b",
+          "word": "Banana",
+          "number": 4
+        },
+        {
+          "kind": "concept",
+          "label": "C c • Cat",
+          "sentence": "I watch a cat.",
+          "activity": "Can you find C?",
+          "scene": "Child watches a calm cat without pulling or grabbing it.",
+          "letter": "C c",
+          "word": "Cat",
+          "number": 5
+        },
+        {
+          "kind": "concept",
+          "label": "D d • Dog",
+          "sentence": "I see a dog.",
+          "activity": "Can you find D?",
+          "scene": "Friendly dog at a comfortable distance with adult nearby.",
+          "letter": "D d",
+          "word": "Dog",
+          "number": 6
+        },
+        {
+          "kind": "concept",
+          "label": "E e • Elephant",
+          "sentence": "I spot a big elephant.",
+          "activity": "Can you find E?",
+          "scene": "Child looks at a toy elephant; no riding a real animal.",
+          "letter": "E e",
+          "word": "Elephant",
+          "number": 7
+        },
+        {
+          "kind": "concept",
+          "label": "F f • Fish",
+          "sentence": "I watch a fish swim.",
+          "activity": "Can you find F?",
+          "scene": "Child observes fish through aquarium glass.",
+          "letter": "F f",
+          "word": "Fish",
+          "number": 8
+        },
+        {
+          "kind": "concept",
+          "label": "G g • Garden",
+          "sentence": "I explore the garden.",
+          "activity": "Can you find G?",
+          "scene": "Child walks on a clear garden path.",
+          "letter": "G g",
+          "word": "Garden",
+          "number": 9
+        },
+        {
+          "kind": "concept",
+          "label": "H h • Hat",
+          "sentence": "I wear my hat.",
+          "activity": "Can you find H?",
+          "scene": "Child putting on a soft hat; identity hair visible.",
+          "letter": "H h",
+          "word": "Hat",
+          "number": 10
+        },
+        {
+          "kind": "concept",
+          "label": "I i • Ice cream",
+          "sentence": "I enjoy a little ice cream.",
+          "activity": "Can you find I?",
+          "scene": "Seated child holds one small ice cream; dietary alternative allowed.",
+          "letter": "I i",
+          "word": "Ice cream",
+          "number": 11
+        },
+        {
+          "kind": "concept",
+          "label": "J j • Juice",
+          "sentence": "I pour a little juice.",
+          "activity": "Can you find J?",
+          "scene": "Child uses small light jug with adult help.",
+          "letter": "J j",
+          "word": "Juice",
+          "number": 12
+        },
+        {
+          "kind": "concept",
+          "label": "K k • Kite",
+          "sentence": "I fly a colourful kite.",
+          "activity": "Can you find K?",
+          "scene": "Open grassy field, no roads or overhead wires.",
+          "letter": "K k",
+          "word": "Kite",
+          "number": 13
+        },
+        {
+          "kind": "concept",
+          "label": "L l • Lemon",
+          "sentence": "I look at a yellow lemon.",
+          "activity": "Can you find L?",
+          "scene": "Whole lemon on low table; no knife.",
+          "letter": "L l",
+          "word": "Lemon",
+          "number": 14
+        },
+        {
+          "kind": "concept",
+          "label": "M m • Moon",
+          "sentence": "I look up at the moon.",
+          "activity": "Can you find M?",
+          "scene": "Child with adult at a safe window, not leaning out.",
+          "letter": "M m",
+          "word": "Moon",
+          "number": 15
+        },
+        {
+          "kind": "concept",
+          "label": "N n • Nest",
+          "sentence": "I spot a bird’s nest.",
+          "activity": "Can you find N?",
+          "scene": "Child observes nest from ground; no touching eggs or climbing.",
+          "letter": "N n",
+          "word": "Nest",
+          "number": 16
+        },
+        {
+          "kind": "concept",
+          "label": "O o • Orange",
+          "sentence": "I hold a round orange.",
+          "activity": "Can you find O?",
+          "scene": "Child holding orange; bright simple background.",
+          "letter": "O o",
+          "word": "Orange",
+          "number": 17
+        },
+        {
+          "kind": "concept",
+          "label": "P p • Pencil",
+          "sentence": "I draw with my pencil.",
+          "activity": "Can you find P?",
+          "scene": "Child seated at desk with thick age-appropriate pencil.",
+          "letter": "P p",
+          "word": "Pencil",
+          "number": 18
+        },
+        {
+          "kind": "concept",
+          "label": "Q q • Quilt",
+          "sentence": "I snuggle under my quilt.",
+          "activity": "Can you find Q?",
+          "scene": "Child resting with face completely uncovered.",
+          "letter": "Q q",
+          "word": "Quilt",
+          "number": 19
+        },
+        {
+          "kind": "concept",
+          "label": "R r • Rainbow",
+          "sentence": "I see a rainbow.",
+          "activity": "Can you find R?",
+          "scene": "Child points to rainbow from garden.",
+          "letter": "R r",
+          "word": "Rainbow",
+          "number": 20
+        },
+        {
+          "kind": "concept",
+          "label": "S s • Sun",
+          "sentence": "The sun lights my day.",
+          "activity": "Can you find S?",
+          "scene": "Child plays in shade, never looking directly at the sun.",
+          "letter": "S s",
+          "word": "Sun",
+          "number": 21
+        },
+        {
+          "kind": "concept",
+          "label": "T t • Tree",
+          "sentence": "I sit beside a tree.",
+          "activity": "Can you find T?",
+          "scene": "Child on grass, broad tree well away from face.",
+          "letter": "T t",
+          "word": "Tree",
+          "number": 22
+        },
+        {
+          "kind": "concept",
+          "label": "U u • Umbrella",
+          "sentence": "I open my umbrella.",
+          "activity": "Can you find U?",
+          "scene": "Child opens umbrella in clear space; adult nearby.",
+          "letter": "U u",
+          "word": "Umbrella",
+          "number": 23
+        },
+        {
+          "kind": "concept",
+          "label": "V v • Van",
+          "sentence": "I see a van.",
+          "activity": "Can you find V?",
+          "scene": "Child on footpath with adult; van parked, not in road.",
+          "letter": "V v",
+          "word": "Van",
+          "number": 24
+        },
+        {
+          "kind": "concept",
+          "label": "W w • Water",
+          "sentence": "I water a little plant.",
+          "activity": "Can you find W?",
+          "scene": "Child uses small watering can, no deep water.",
+          "letter": "W w",
+          "word": "Water",
+          "number": 25
+        },
+        {
+          "kind": "concept",
+          "label": "X x • Box",
+          "sentence": "I find x in box.",
+          "activity": "Can you find X?",
+          "scene": "Child puts toy in a box. Typeset the x in box with emphasis; do not say box starts with X.",
+          "letter": "X x",
+          "word": "Box",
+          "number": 26
+        },
+        {
+          "kind": "concept",
+          "label": "Y y • Yo-yo",
+          "sentence": "I play with a yo-yo.",
+          "activity": "Can you find Y?",
+          "scene": "Short string, supervised play, no string near neck.",
+          "letter": "Y y",
+          "word": "Yo-yo",
+          "number": 27
+        },
+        {
+          "kind": "concept",
+          "label": "Z z • Zebra",
+          "sentence": "I spot a striped zebra.",
+          "activity": "Can you find Z?",
+          "scene": "Child looks at a zebra picture or toy; no wild-animal contact.",
+          "letter": "Z z",
+          "word": "Zebra",
+          "number": 28
+        },
+        {
+          "kind": "review",
+          "label": "My alphabet shelf",
+          "sentence": "I can look for letters all around me.",
+          "activity": "Find the first letter of your name.",
+          "scene": "Letter cards A-Z, all typeset separately; child points to first name letter.",
+          "number": 29
+        },
+        {
+          "kind": "celebration",
+          "label": "Look what I learned!",
+          "sentence": "Well done, {name}!",
+          "activity": "Choose your favourite page.",
+          "scene": "Approved child holding a simple celebration card. No achievement scores.",
+          "number": 30
+        },
+        {
+          "kind": "closing",
+          "label": "See you next time",
+          "sentence": "There is more to discover.",
+          "activity": "What shall we explore next?",
+          "scene": "Child waving beside this book; same clothing and identity.",
+          "number": 31
+        },
+        {
+          "kind": "imprint",
+          "label": "Booktimes",
+          "sentence": "A personalized learning book.",
+          "activity": "Read with a grown-up.",
+          "scene": "Small decorative motif only. Copyright/imprint details to be supplied before publication.",
+          "number": 32
+        }
+      ]
+    },
+    "ta": {
+      "title": "என் எழுத்துப் பயணம்",
+      "cover_title": "{name} — என் எழுத்துப் பயணம்",
+      "interior_page_count": 40,
+      "pages": [
+        {
+          "kind": "title",
+          "label": "என் எழுத்துப் பயணம்",
+          "sentence": "{name} இடம்பெறும் ஒரு சிறிய புத்தகம்.",
+          "activity": "உன் பெயரைச் சொல்.",
+          "scene": "Approved child portrait; clear face; no secondary child.",
+          "number": 1
+        },
+        {
+          "kind": "dedication",
+          "label": "உனக்காக",
+          "sentence": "{dedication}",
+          "activity": "சேர்ந்து படிப்போம்.",
+          "scene": "Small approved child portrait and generous blank dedication space.",
+          "number": 2
+        },
+        {
+          "kind": "concept",
+          "label": "அ • அணில்",
+          "sentence": "நான் அணிலைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child watching a squirrel from a safe distance.",
+          "letter": "அ",
+          "word": "அணில்",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 3
+        },
+        {
+          "kind": "concept",
+          "label": "ஆ • ஆடு",
+          "sentence": "நான் ஆட்டைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child looking at a goat from outside its enclosure.",
+          "letter": "ஆ",
+          "word": "ஆடு",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 4
+        },
+        {
+          "kind": "concept",
+          "label": "இ • இலை",
+          "sentence": "நான் இலையைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child holds a broad clean fallen leaf.",
+          "letter": "இ",
+          "word": "இலை",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 5
+        },
+        {
+          "kind": "concept",
+          "label": "ஈ • ஈ",
+          "sentence": "நான் ஈயைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child observes a fly at a distance; do not touch it.",
+          "letter": "ஈ",
+          "word": "ஈ",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 6
+        },
+        {
+          "kind": "concept",
+          "label": "உ • உரல்",
+          "sentence": "நான் உரலைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child beside a displayed traditional mortar, adult handles equipment.",
+          "letter": "உ",
+          "word": "உரல்",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 7
+        },
+        {
+          "kind": "concept",
+          "label": "ஊ • ஊஞ்சல்",
+          "sentence": "நான் ஊஞ்சலில் ஆடுகிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child seated on low swing with adult support.",
+          "letter": "ஊ",
+          "word": "ஊஞ்சல்",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 8
+        },
+        {
+          "kind": "concept",
+          "label": "எ • எலி",
+          "sentence": "நான் எலியின் படத்தைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child points to mouse in picture book.",
+          "letter": "எ",
+          "word": "எலி",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 9
+        },
+        {
+          "kind": "concept",
+          "label": "ஏ • ஏணி",
+          "sentence": "நான் ஏணியைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child on ground, adult beside safely stored ladder; no climbing.",
+          "letter": "ஏ",
+          "word": "ஏணி",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 10
+        },
+        {
+          "kind": "concept",
+          "label": "ஐ • ஐந்து",
+          "sentence": "நான் ஐந்து விரல்களைக் காட்டுகிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child shows one anatomically accurate five-finger hand.",
+          "letter": "ஐ",
+          "word": "ஐந்து",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 11
+        },
+        {
+          "kind": "concept",
+          "label": "ஒ • ஒட்டகம்",
+          "sentence": "நான் ஒட்டகத்தின் படத்தைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child points to camel picture; no riding.",
+          "letter": "ஒ",
+          "word": "ஒட்டகம்",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 12
+        },
+        {
+          "kind": "concept",
+          "label": "ஓ • ஓடம்",
+          "sentence": "நான் ஓடத்தின் படத்தைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child examines boat picture, no real water scene.",
+          "letter": "ஓ",
+          "word": "ஓடம்",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 13
+        },
+        {
+          "kind": "concept",
+          "label": "ஔ • ஔவை",
+          "sentence": "நான் ஔவையின் படத்தைப் பார்க்கிறேன்.",
+          "activity": "எழுத்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child and adult reading illustrated portrait of Avvaiyar; no copyrighted likeness copying.",
+          "letter": "ஔ",
+          "word": "ஔவை",
+          "teaching_note": "Vowel and example begin with the same letter.",
+          "number": 14
+        },
+        {
+          "kind": "concept",
+          "label": "க் • பக்கம்",
+          "sentence": "ஒரு பக்கத்தைத் திருப்புகிறேன்.",
+          "activity": "சொல்லில் க் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child turning a book page.",
+          "letter": "க்",
+          "word": "பக்கம்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 15
+        },
+        {
+          "kind": "concept",
+          "label": "ங் • சங்கு",
+          "sentence": "சங்கின் படத்தைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ங் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child observes large conch picture, no blowing.",
+          "letter": "ங்",
+          "word": "சங்கு",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 16
+        },
+        {
+          "kind": "concept",
+          "label": "ச் • பச்சை",
+          "sentence": "பச்சை நிறத்தைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ச் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child matching green card and leaf.",
+          "letter": "ச்",
+          "word": "பச்சை",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 17
+        },
+        {
+          "kind": "concept",
+          "label": "ஞ் • மஞ்சள்",
+          "sentence": "மஞ்சள் நிறத்தைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ஞ் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child pointing to yellow card; not handling turmeric powder.",
+          "letter": "ஞ்",
+          "word": "மஞ்சள்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 18
+        },
+        {
+          "kind": "concept",
+          "label": "ட் • பட்டம்",
+          "sentence": "பட்டத்தைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ட் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child safely flying a kite in open grass.",
+          "letter": "ட்",
+          "word": "பட்டம்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 19
+        },
+        {
+          "kind": "concept",
+          "label": "ண் • கண்",
+          "sentence": "என் கண்ணைக் காட்டுகிறேன்.",
+          "activity": "சொல்லில் ண் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child points near eye without touching it.",
+          "letter": "ண்",
+          "word": "கண்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 20
+        },
+        {
+          "kind": "concept",
+          "label": "த் • பத்து",
+          "sentence": "பத்து கட்டைகளை எண்ணுகிறேன்.",
+          "activity": "சொல்லில் த் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child counts ten large blocks.",
+          "letter": "த்",
+          "word": "பத்து",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 21
+        },
+        {
+          "kind": "concept",
+          "label": "ந் • பந்து",
+          "sentence": "பந்தை உருட்டுகிறேன்.",
+          "activity": "சொல்லில் ந் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child rolls large soft ball.",
+          "letter": "ந்",
+          "word": "பந்து",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 22
+        },
+        {
+          "kind": "concept",
+          "label": "ப் • கப்பல்",
+          "sentence": "கப்பலின் படத்தைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ப் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child with ship picture book.",
+          "letter": "ப்",
+          "word": "கப்பல்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 23
+        },
+        {
+          "kind": "concept",
+          "label": "ம் • மரம்",
+          "sentence": "மரத்தைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ம் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child near tree on safe ground.",
+          "letter": "ம்",
+          "word": "மரம்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 24
+        },
+        {
+          "kind": "concept",
+          "label": "ய் • நாய்",
+          "sentence": "நாயைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ய் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child looking at calm dog from distance.",
+          "letter": "ய்",
+          "word": "நாய்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 25
+        },
+        {
+          "kind": "concept",
+          "label": "ர் • மலர்",
+          "sentence": "மலரைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ர் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child looking at flower.",
+          "letter": "ர்",
+          "word": "மலர்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 26
+        },
+        {
+          "kind": "concept",
+          "label": "ல் • பல்",
+          "sentence": "என் பற்களைக் காட்டுகிறேன்.",
+          "activity": "சொல்லில் ல் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Smiling child, natural age-appropriate teeth.",
+          "letter": "ல்",
+          "word": "பல்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 27
+        },
+        {
+          "kind": "concept",
+          "label": "வ் • செவ்வாய்",
+          "sentence": "செவ்வாயின் படத்தைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் வ் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child examining simple Mars picture in book.",
+          "letter": "வ்",
+          "word": "செவ்வாய்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 28
+        },
+        {
+          "kind": "concept",
+          "label": "ழ் • தமிழ்",
+          "sentence": "தமிழ் எழுத்துகளைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ழ் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child with Tamil letter cards; exact text added separately.",
+          "letter": "ழ்",
+          "word": "தமிழ்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 29
+        },
+        {
+          "kind": "concept",
+          "label": "ள் • பள்ளி",
+          "sentence": "பள்ளிக்குச் செல்கிறேன்.",
+          "activity": "சொல்லில் ள் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child walking to school with adult.",
+          "letter": "ள்",
+          "word": "பள்ளி",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 30
+        },
+        {
+          "kind": "concept",
+          "label": "ற் • காற்று",
+          "sentence": "காற்றில் இலை அசைகிறது.",
+          "activity": "சொல்லில் ற் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child watches leaves moving in gentle breeze.",
+          "letter": "ற்",
+          "word": "காற்று",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 31
+        },
+        {
+          "kind": "concept",
+          "label": "ன் • மீன்",
+          "sentence": "மீன் நீந்துவதைப் பார்க்கிறேன்.",
+          "activity": "சொல்லில் ன் எழுத்தைக் கண்டுபிடி.",
+          "scene": "Child looking at fish in aquarium.",
+          "letter": "ன்",
+          "word": "மீன்",
+          "teaching_note": "Consonant recognition inside a word; do not claim a pure consonant starts this word. Highlight the exact consonant in typesetting.",
+          "number": 32
+        },
+        {
+          "kind": "concept",
+          "label": "ஃ • ஆய்தம்",
+          "sentence": "இது ஆய்த எழுத்து.",
+          "activity": "மூன்று புள்ளிகளைக் கவனி.",
+          "scene": "Child looks at one large correctly typeset ஃ card.",
+          "letter": "ஃ",
+          "word": "ஆய்தம்",
+          "teaching_note": "Recognition only; do not invent a starting-word example.",
+          "number": 33
+        },
+        {
+          "kind": "review",
+          "label": "உயிரெழுத்துகள்",
+          "sentence": "உயிரெழுத்துகள் பன்னிரண்டு.",
+          "activity": "அ முதல் ஔ வரை சுட்டிக்காட்டு.",
+          "scene": "Twelve vowel cards in correct order, text typeset separately.",
+          "number": 34
+        },
+        {
+          "kind": "review",
+          "label": "மெய்யெழுத்துகள்",
+          "sentence": "மெய்யெழுத்துகள் பதினெட்டு.",
+          "activity": "உனக்குத் தெரிந்த எழுத்தைச் சொல்.",
+          "scene": "Eighteen consonant cards in correct order, with pulli marks intact.",
+          "number": 35
+        },
+        {
+          "kind": "review",
+          "label": "என் எழுத்து விளையாட்டு",
+          "sentence": "எழுத்துகளைச் சேர்த்துச் சொற்களை உருவாக்கலாம்.",
+          "activity": "உன் பெயரில் உள்ள எழுத்துகளைப் பார்.",
+          "scene": "Child with own name card; no claim that all 247 forms are taught.",
+          "number": 36
+        },
+        {
+          "kind": "celebration",
+          "label": "நான் கற்றுக்கொண்டேன்!",
+          "sentence": "வாழ்த்துகள், {name}!",
+          "activity": "உனக்குப் பிடித்த பக்கத்தைத் தேர்ந்தெடு.",
+          "scene": "Approved child holding a simple celebration card. No achievement scores.",
+          "number": 37
+        },
+        {
+          "kind": "closing",
+          "label": "மீண்டும் சந்திப்போம்",
+          "sentence": "இன்னும் நிறைய கற்றுக்கொள்ளலாம்.",
+          "activity": "அடுத்து எதைப் பற்றிக் கற்கலாம்?",
+          "scene": "Child waving beside this book; same clothing and identity.",
+          "number": 38
+        },
+        {
+          "kind": "caregiver",
+          "label": "சேர்ந்து படிப்போம்",
+          "sentence": "பார், சுட்டிக்காட்டு, சொற்களைச் சொல்.",
+          "activity": "பொறுமையாகப் படிப்போம்.",
+          "scene": "Quiet reading corner; child reading with an adult whose face is not personalized.",
+          "number": 39
+        },
+        {
+          "kind": "imprint",
+          "label": "புக்டைம்ஸ்",
+          "sentence": "ஒரு தனிப்பயன் கற்றல் புத்தகம்.",
+          "activity": "பெரியவருடன் சேர்ந்து படி.",
+          "scene": "Small decorative motif only. Copyright/imprint details to be supplied before publication.",
+          "number": 40
+        }
+      ]
+    }
+  }
+}

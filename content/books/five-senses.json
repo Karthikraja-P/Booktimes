@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "design": {
+    "trim_mm": [
+      210,
+      210
+    ],
+    "bleed_mm": 3,
+    "safe_margin_mm": 12,
+    "artwork_size_px_300dpi": [
+      2552,
+      2552
+    ],
+    "binding": "TBD with printer; page counts are editorial targets, not imposed print files",
+    "text": "Editable separate text layer; never rely on generated text inside images",
+    "style": "Semi-realistic soft storybook illustration; same approved child identity throughout each separate book",
+    "personalization": [
+      "child display name",
+      "approved reference photo/identity",
+      "pronouns where needed",
+      "dedication",
+      "book language"
+    ],
+    "status": "Design draft; no child photo supplied; visual examples use a fictional sample child; not published to customer catalogue"
+  },
+  "id": "five-senses",
+  "topic": "Sense organs / Five senses",
+  "age": "3–6",
+  "palette": {
+    "background": "#F1F6EA",
+    "accent": "#6D8456",
+    "secondary": "#E8D1B3"
+  },
+  "editions": {
+    "en": {
+      "title": "My Five Senses",
+      "cover_title": "{name}’s My Five Senses",
+      "interior_page_count": 24,
+      "pages": [
+        {
+          "kind": "title",
+          "label": "My Five Senses",
+          "sentence": "A little book, starring {name}.",
+          "activity": "Say your name.",
+          "scene": "Approved child portrait; clear face; no secondary child.",
+          "number": 1
+        },
+        {
+          "kind": "dedication",
+          "label": "Made for you",
+          "sentence": "{dedication}",
+          "activity": "Read together.",
+          "scene": "Small approved child portrait and generous blank dedication space.",
+          "number": 2
+        },
+        {
+          "kind": "concept",
+          "label": "Eyes • See",
+          "sentence": "I use my eyes to see colours.",
+          "activity": "Find something red.",
+          "scene": "Child looks at coloured blocks; eyes visible.",
+          "number": 3
+        },
+        {
+          "kind": "concept",
+          "label": "Look and find",
+          "sentence": "I spot a round ball.",
+          "activity": "Point to the ball.",
+          "scene": "Child points to one ball among large toys.",
+          "number": 4
+        },
+        {
+          "kind": "concept",
+          "label": "A gentle break",
+          "sentence": "I give my eyes a little rest.",
+          "activity": "Look away from the page for a moment.",
+          "scene": "Child resting calmly away from bright lights; never looking at sun.",
+          "number": 5
+        },
+        {
+          "kind": "concept",
+          "label": "Ears • Hear",
+          "sentence": "I use my ears to hear birds.",
+          "activity": "Listen with a grown-up.",
+          "scene": "Child in garden listening to distant birds.",
+          "number": 6
+        },
+        {
+          "kind": "concept",
+          "label": "Sounds around me",
+          "sentence": "A bell and a drum sound different.",
+          "activity": "Which sound can you copy softly?",
+          "scene": "Bell and small drum far from ears; gentle play.",
+          "number": 7
+        },
+        {
+          "kind": "concept",
+          "label": "Gentle sounds",
+          "sentence": "I enjoy gentle sounds.",
+          "activity": "Keep sounds comfortable.",
+          "scene": "Child listening to soft music with adult; no loud equipment.",
+          "number": 8
+        },
+        {
+          "kind": "concept",
+          "label": "Nose • Smell",
+          "sentence": "I use my nose to smell a flower.",
+          "activity": "Smell a familiar flower with a grown-up.",
+          "scene": "Child near familiar non-irritating flower; avoid pollen/allergy triggers.",
+          "number": 9
+        },
+        {
+          "kind": "concept",
+          "label": "Two familiar smells",
+          "sentence": "A lemon and mint smell different.",
+          "activity": "Which smell do you recognise?",
+          "scene": "Whole lemon and mint at safe distance; no powders or oils.",
+          "number": 10
+        },
+        {
+          "kind": "concept",
+          "label": "Ask before smelling",
+          "sentence": "I ask a grown-up before smelling something new.",
+          "activity": "Choose only familiar, safe things.",
+          "scene": "Child asks adult beside two familiar foods; no cleaning products.",
+          "number": 11
+        },
+        {
+          "kind": "concept",
+          "label": "Tongue • Taste",
+          "sentence": "My tongue helps me taste food.",
+          "activity": "Talk about a food you know.",
+          "scene": "Seated child with caregiver-approved soft food.",
+          "number": 12
+        },
+        {
+          "kind": "concept",
+          "label": "Sweet and sour",
+          "sentence": "Mango can taste sweet. Lemon can taste sour.",
+          "activity": "Name a taste you remember.",
+          "scene": "Pictures of mango and lemon; tasting is not required.",
+          "number": 13
+        },
+        {
+          "kind": "concept",
+          "label": "Only food is for tasting",
+          "sentence": "I ask before tasting something new.",
+          "activity": "Never taste an unknown object.",
+          "scene": "Child asks adult at food table; no non-food items near mouth.",
+          "number": 14
+        },
+        {
+          "kind": "concept",
+          "label": "Skin • Touch",
+          "sentence": "My skin helps me feel a soft cloth.",
+          "activity": "Touch a clean, soft cloth.",
+          "scene": "Child touching soft cotton with hand; label SKIN, not hand as sense organ.",
+          "number": 15
+        },
+        {
+          "kind": "concept",
+          "label": "Different textures",
+          "sentence": "I feel smooth and bumpy surfaces.",
+          "activity": "Compare two safe textures.",
+          "scene": "Smooth card and textured fabric; no sandpaper or sharp edges.",
+          "number": 16
+        },
+        {
+          "kind": "concept",
+          "label": "Touch safely",
+          "sentence": "I ask before touching something unfamiliar.",
+          "activity": "Leave hot and sharp things alone.",
+          "scene": "Child asks adult with safe toy; never stage contact with hot/sharp objects.",
+          "number": 17
+        },
+        {
+          "kind": "review",
+          "label": "Five familiar senses",
+          "sentence": "Eyes, ears, nose, tongue, and skin help me explore.",
+          "activity": "Match each body part to its sense.",
+          "scene": "Five accurate icons: eye, ear, nose, tongue, skin patch. Hand may illustrate touch, never replace skin label.",
+          "number": 18
+        },
+        {
+          "kind": "review",
+          "label": "Match and discover",
+          "sentence": "I can see a colour and hear a sound.",
+          "activity": "Point to the eyes and the ears.",
+          "scene": "Child with colour card and bird picture.",
+          "number": 19
+        },
+        {
+          "kind": "review",
+          "label": "One orange, many senses",
+          "sentence": "I can look at and smell an orange.",
+          "activity": "What else could you notice with a grown-up?",
+          "scene": "Whole orange; cut/taste only by adult and if suitable, not required.",
+          "number": 20
+        },
+        {
+          "kind": "review",
+          "label": "Ask and explore",
+          "sentence": "A grown-up can help me explore safely.",
+          "activity": "Choose one safe activity together.",
+          "scene": "Child chooses familiar flower or soft cloth with caregiver.",
+          "number": 21
+        },
+        {
+          "kind": "celebration",
+          "label": "Look what I learned!",
+          "sentence": "Well done, {name}!",
+          "activity": "Choose your favourite page.",
+          "scene": "Approved child holding a simple celebration card. No achievement scores.",
+          "number": 22
+        },
+        {
+          "kind": "closing",
+          "label": "See you next time",
+          "sentence": "There is more to discover.",
+          "activity": "What shall we explore next?",
+          "scene": "Child waving beside this book; same clothing and identity.",
+          "number": 23
+        },
+        {
+          "kind": "imprint",
+          "label": "Booktimes",
+          "sentence": "A personalized learning book.",
+          "activity": "Read with a grown-up.",
+          "scene": "Small decorative motif only. Copyright/imprint details to be supplied before publication.",
+          "number": 24
+        }
+      ]
+    },
+    "ta": {
+      "title": "என் ஐம்புலன்கள்",
+      "cover_title": "{name} — என் ஐம்புலன்கள்",
+      "interior_page_count": 24,
+      "pages": [
+        {
+          "kind": "title",
+          "label": "என் ஐம்புலன்கள்",
+          "sentence": "{name} இடம்பெறும் ஒரு சிறிய புத்தகம்.",
+          "activity": "உன் பெயரைச் சொல்.",
+          "scene": "Approved child portrait; clear face; no secondary child.",
+          "number": 1
+        },
+        {
+          "kind": "dedication",
+          "label": "உனக்காக",
+          "sentence": "{dedication}",
+          "activity": "சேர்ந்து படிப்போம்.",
+          "scene": "Small approved child portrait and generous blank dedication space.",
+          "number": 2
+        },
+        {
+          "kind": "concept",
+          "label": "கண்கள் • பார்த்தல்",
+          "sentence": "நான் கண்களால் நிறங்களைப் பார்க்கிறேன்.",
+          "activity": "சிவப்பு நிறப் பொருளைக் கண்டுபிடி.",
+          "scene": "Child looks at coloured blocks; eyes visible.",
+          "number": 3
+        },
+        {
+          "kind": "concept",
+          "label": "பார்த்துக் கண்டுபிடி",
+          "sentence": "நான் உருண்டையான பந்தைப் பார்க்கிறேன்.",
+          "activity": "பந்தைச் சுட்டிக்காட்டு.",
+          "scene": "Child points to one ball among large toys.",
+          "number": 4
+        },
+        {
+          "kind": "concept",
+          "label": "சிறிய ஓய்வு",
+          "sentence": "நான் கண்களுக்குச் சிறிய ஓய்வு கொடுக்கிறேன்.",
+          "activity": "ஒரு கணம் பக்கத்திலிருந்து பார்வையைத் திருப்பு.",
+          "scene": "Child resting calmly away from bright lights; never looking at sun.",
+          "number": 5
+        },
+        {
+          "kind": "concept",
+          "label": "காதுகள் • கேட்டல்",
+          "sentence": "நான் காதுகளால் பறவைகளின் ஒலியைக் கேட்கிறேன்.",
+          "activity": "பெரியவருடன் சேர்ந்து கேள்.",
+          "scene": "Child in garden listening to distant birds.",
+          "number": 6
+        },
+        {
+          "kind": "concept",
+          "label": "என்னைச் சுற்றியுள்ள ஒலிகள்",
+          "sentence": "மணியின் ஒலியும் முரசின் ஒலியும் வேறுபடும்.",
+          "activity": "எந்த ஒலியை மெதுவாகச் செய்து காட்டலாம்?",
+          "scene": "Bell and small drum far from ears; gentle play.",
+          "number": 7
+        },
+        {
+          "kind": "concept",
+          "label": "மென்மையான ஒலிகள்",
+          "sentence": "நான் மென்மையான ஒலிகளை ரசிக்கிறேன்.",
+          "activity": "இதமான ஒலிகளைக் கேள்.",
+          "scene": "Child listening to soft music with adult; no loud equipment.",
+          "number": 8
+        },
+        {
+          "kind": "concept",
+          "label": "மூக்கு • நுகர்தல்",
+          "sentence": "நான் மூக்கால் மலரின் மணத்தை நுகர்கிறேன்.",
+          "activity": "பெரியவருடன் பழக்கமான மலரின் மணத்தை நுகர்.",
+          "scene": "Child near familiar non-irritating flower; avoid pollen/allergy triggers.",
+          "number": 9
+        },
+        {
+          "kind": "concept",
+          "label": "இரண்டு பழக்கமான மணங்கள்",
+          "sentence": "எலுமிச்சையும் புதினாவும் வெவ்வேறு மணம் கொண்டவை.",
+          "activity": "எந்த மணம் உனக்குத் தெரிகிறது?",
+          "scene": "Whole lemon and mint at safe distance; no powders or oils.",
+          "number": 10
+        },
+        {
+          "kind": "concept",
+          "label": "நுகரும் முன் கேள்",
+          "sentence": "புதிய பொருளை நுகரும் முன் நான் பெரியவரிடம் கேட்கிறேன்.",
+          "activity": "பழக்கமான பாதுகாப்பான பொருளை மட்டும் தேர்ந்தெடு.",
+          "scene": "Child asks adult beside two familiar foods; no cleaning products.",
+          "number": 11
+        },
+        {
+          "kind": "concept",
+          "label": "நாக்கு • சுவைத்தல்",
+          "sentence": "என் நாக்கு உணவின் சுவையை அறிய உதவுகிறது.",
+          "activity": "உனக்குத் தெரிந்த உணவைப் பற்றிப் பேசு.",
+          "scene": "Seated child with caregiver-approved soft food.",
+          "number": 12
+        },
+        {
+          "kind": "concept",
+          "label": "இனிப்பும் புளிப்பும்",
+          "sentence": "மாம்பழம் இனிப்பாக இருக்கும். எலுமிச்சை புளிப்பாக இருக்கும்.",
+          "activity": "உனக்கு நினைவில் உள்ள ஒரு சுவையைச் சொல்.",
+          "scene": "Pictures of mango and lemon; tasting is not required.",
+          "number": 13
+        },
+        {
+          "kind": "concept",
+          "label": "உணவை மட்டுமே சுவைப்போம்",
+          "sentence": "புதிய உணவைச் சுவைக்கும் முன் நான் பெரியவரிடம் கேட்கிறேன்.",
+          "activity": "தெரியாத பொருளைச் சுவைக்காதே.",
+          "scene": "Child asks adult at food table; no non-food items near mouth.",
+          "number": 14
+        },
+        {
+          "kind": "concept",
+          "label": "தோல் • தொடுதல்",
+          "sentence": "என் தோல் மென்மையான துணியை உணர உதவுகிறது.",
+          "activity": "சுத்தமான மென்மையான துணியைத் தொட்டுப் பார்.",
+          "scene": "Child touching soft cotton with hand; label SKIN, not hand as sense organ.",
+          "number": 15
+        },
+        {
+          "kind": "concept",
+          "label": "வெவ்வேறு தன்மைகள்",
+          "sentence": "நான் வழவழப்பான மேற்பரப்பையும் மேடுபள்ளமான மேற்பரப்பையும் உணர்கிறேன்.",
+          "activity": "பாதுகாப்பான இரண்டு மேற்பரப்புகளை ஒப்பிடு.",
+          "scene": "Smooth card and textured fabric; no sandpaper or sharp edges.",
+          "number": 16
+        },
+        {
+          "kind": "concept",
+          "label": "பாதுகாப்பாகத் தொடு",
+          "sentence": "பழக்கமில்லாத பொருளைத் தொடும் முன் நான் பெரியவரிடம் கேட்கிறேன்.",
+          "activity": "சூடான பொருளையும் கூர்மையான பொருளையும் தொடாதே.",
+          "scene": "Child asks adult with safe toy; never stage contact with hot/sharp objects.",
+          "number": 17
+        },
+        {
+          "kind": "review",
+          "label": "பழக்கமான ஐந்து புலன்கள்",
+          "sentence": "கண்கள், காதுகள், மூக்கு, நாக்கு, தோல் ஆகியவை உலகை அறிய உதவுகின்றன.",
+          "activity": "உறுப்பையும் புலனையும் பொருத்து.",
+          "scene": "Five correctly labelled sense-organ icons.",
+          "number": 18
+        },
+        {
+          "kind": "review",
+          "label": "பொருத்திக் கண்டுபிடி",
+          "sentence": "நிறத்தைப் பார்க்கலாம்; ஒலியைக் கேட்கலாம்.",
+          "activity": "கண்களையும் காதுகளையும் சுட்டிக்காட்டு.",
+          "scene": "Child with colour card and bird picture.",
+          "number": 19
+        },
+        {
+          "kind": "review",
+          "label": "ஓர் ஆரஞ்சு, பல உணர்வுகள்",
+          "sentence": "ஆரஞ்சைப் பார்க்கவும் அதன் மணத்தை நுகரவும் முடியும்.",
+          "activity": "பெரியவருடன் சேர்ந்து வேறு எதைக் கவனிக்கலாம்?",
+          "scene": "One whole orange; no compulsory tasting.",
+          "number": 20
+        },
+        {
+          "kind": "review",
+          "label": "கேட்டுத் தெரிந்துகொள்",
+          "sentence": "பாதுகாப்பாக அறிந்துகொள்ளப் பெரியவர் உதவலாம்.",
+          "activity": "பாதுகாப்பான ஒரு செயலைச் சேர்ந்து தேர்ந்தெடு.",
+          "scene": "Child and caregiver with safe familiar textures.",
+          "number": 21
+        },
+        {
+          "kind": "celebration",
+          "label": "நான் கற்றுக்கொண்டேன்!",
+          "sentence": "வாழ்த்துகள், {name}!",
+          "activity": "உனக்குப் பிடித்த பக்கத்தைத் தேர்ந்தெடு.",
+          "scene": "Approved child holding a simple celebration card. No achievement scores.",
+          "number": 22
+        },
+        {
+          "kind": "closing",
+          "label": "மீண்டும் சந்திப்போம்",
+          "sentence": "இன்னும் நிறைய கற்றுக்கொள்ளலாம்.",
+          "activity": "அடுத்து எதைப் பற்றிக் கற்கலாம்?",
+          "scene": "Child waving beside this book; same clothing and identity.",
+          "number": 23
+        },
+        {
+          "kind": "imprint",
+          "label": "புக்டைம்ஸ்",
+          "sentence": "ஒரு தனிப்பயன் கற்றல் புத்தகம்.",
+          "activity": "பெரியவருடன் சேர்ந்து படி.",
+          "scene": "Small decorative motif only. Copyright/imprint details to be supplied before publication.",
+          "number": 24
+        }
+      ]
+    }
+  }
+}
