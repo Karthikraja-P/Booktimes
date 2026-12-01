@@ -35,6 +35,8 @@ Open the repository root in Visual Studio Code. This gives you both apps, script
 
 Frontend pages compose feature views. The shared hook owns customer flow state. UI calls the API client; it never reads databases or private object storage directly.
 
+The website interface stays in English. `bookLanguage` in the personalization hook controls only the book content language sent as `language` to the backend. Selecting Tamil must not translate the website or change its HTML `lang="en"` attribute.
+
 Backend routes translate HTTP requests into service calls. Services own business rules. Repositories store records; storage adapters store private bytes. `main.py` assembles these pieces without carrying endpoint implementations.
 
 ## Working on this repository

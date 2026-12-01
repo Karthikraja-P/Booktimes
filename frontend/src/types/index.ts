@@ -17,6 +17,7 @@ export type Collection = {
     color: string;
 };
 export type Draft = {
+    language: "en" | "ta";
     id: string;
     book_id: string;
     name: string;

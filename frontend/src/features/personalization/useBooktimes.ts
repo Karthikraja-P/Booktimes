@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { api } from "../../lib/api";
 import type { Book, Collection, Draft, Job } from "../../types";
 export function useBooktimes() {
-    const [lang, setLang] = useState<"en" | "ta">("en");
+    const [bookLanguage, setBookLanguage] = useState<"en" | "ta">("en");
     const [books, setBooks] = useState<Book[]>([]), [collections, setCollections] = useState<Collection[]>([]);
     const [filter, setFilter] = useState("all"), [selected, setSelected] = useState<Book | null>(null);
     const [view, setView] = useState<"home" | "personalize" | "saved">("home");
@@ -14,10 +14,6 @@ export function useBooktimes() {
     const [draft, setDraft] = useState<Draft | null>(null), [job, setJob] = useState<Job | null>(null), [saved, setSaved] = useState<Draft[]>([]);
     const [ready, setReady] = useState(false);
     const titleRef = useRef<HTMLHeadingElement>(null);
-    const t = (en: string, ta: string) => lang === "en" ? en : ta;
-    useEffect(() => {
-        document.documentElement.lang = lang;
-    }, [lang]);
     useEffect(() => {
         let active = true;
         Promise.all([api<{
@@ -74,7 +70,7 @@ export function useBooktimes() {
                 const asset = await api<{
                     id: string;
                 }>("/assets", { method: "POST", body: data });
-                current = await api<Draft>("/personalizations", { method: "POST", body: JSON.stringify({ book_id: selected.id, name: name.trim(), pronouns, language: lang, style, dedication, photo_id: asset.id, consent }) });
+                current = await api<Draft>("/personalizations", { method: "POST", body: JSON.stringify({ book_id: selected.id, name: name.trim(), pronouns, language: bookLanguage, style, dedication, photo_id: asset.id, consent }) });
                 setDraft(current);
             }
             const task = await api<Job>("/generation/preview", { method: "POST", body: JSON.stringify({ draft_id: current.id }) });
@@ -112,6 +108,7 @@ export function useBooktimes() {
             });
             setSelected(books.find(b => b.id === item.book_id) || null);
             setName(item.name);
+            setBookLanguage(item.language);
             setDraft(item);
             setJob(task);
             setStep(3);
@@ -136,6 +133,6 @@ export function useBooktimes() {
             setBusy(false);
         }
     }
-    return { lang, setLang, books, collections, filter, setFilter, selected, view, setView, step, setStep, name, setName, pronouns, setPronouns, style, setStyle, dedication, setDedication, photo, setPhoto, photoUrl, consent, setConsent, busy, setBusy, error, setError, draft, setDraft, job, setJob, saved, setSaved, ready, titleRef, t, choose, submit, loadSaved, resume, approve };
+    return { bookLanguage, setBookLanguage, books, collections, filter, setFilter, selected, view, setView, step, setStep, name, setName, pronouns, setPronouns, style, setStyle, dedication, setDedication, photo, setPhoto, photoUrl, consent, setConsent, busy, setBusy, error, setError, draft, setDraft, job, setJob, saved, setSaved, ready, titleRef, choose, submit, loadSaved, resume, approve };
 }
 export type BooktimesState = ReturnType<typeof useBooktimes>;
