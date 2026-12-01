@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;600&display=swap');
 :root {
   --ink:#293e36;
-  --muted:#68736b;
+  --muted:#526057;
   --paper:#fffcf5;
   --green:#254f3e;
   --line:#e7e7d9;
@@ -20,11 +20,12 @@ html {
   scroll-padding-top:30px
 }
 body {
+  font-weight:700;
   margin:0;
   background:var(--paper);
   color:var(--ink);
   font-family:'DM Sans','Noto Sans Tamil',sans-serif;
-  font-size:15px;
+  font-size:18px;
   line-height:1.6
 }
 button,input,textarea,select {
@@ -80,9 +81,10 @@ h2[tabindex]:focus {
   outline:none
 }
 .announcement {
+  font-weight:700;
   text-align:center;
   background:#e6edda;
-  font-size:12px;
+  font-size:15px;
   letter-spacing:.3px;
   padding:9px 15px
 }
@@ -127,18 +129,20 @@ header {
   color:#e6aa61
 }
 nav {
+  font-weight:700;
   display:flex;
   gap:34px;
-  font-size:13px
+  font-size:16px
 }
 nav a:hover,.text-button:hover {
   color:#9b5937
 }
 .header-actions {
+  font-weight:700;
   display:flex;
   gap:23px;
   align-items:center;
-  font-size:13px
+  font-size:16px
 }
 .language {
   border-right:1px solid var(--line);
@@ -159,9 +163,9 @@ nav a:hover,.text-button:hover {
   padding:25px 5% 45px
 }
 .eyebrow {
-  font-size:10px;
+  font-size:14px;
   font-weight:700;
-  letter-spacing:2px;
+  letter-spacing:1px;
   display:inline-flex;
   align-items:center;
   gap:8px
@@ -195,8 +199,9 @@ nav a:hover,.text-button:hover {
   border-radius:50%
 }
 .hero-copy>p {
+  font-weight:700;
   max-width:380px;
-  font-size:15px;
+  font-size:18px;
   line-height:1.8;
   margin-bottom:29px
 }
@@ -217,8 +222,8 @@ nav a:hover,.text-button:hover {
   color:#fffbed;
   border-radius:9px;
   padding:14px 23px;
-  font-size:13px;
-  font-weight:600;
+  font-size:16px;
+  font-weight:700;
   min-height:48px;
   transition:background .2s,transform .2s
 }
@@ -227,7 +232,8 @@ nav a:hover,.text-button:hover {
   transform:translateY(-1px)
 }
 .hero-note {
-  font-size:11px;
+  font-weight:700;
+  font-size:14px;
   color:var(--muted);
   margin-top:18px
 }
@@ -287,8 +293,9 @@ nav a:hover,.text-button:hover {
   background:var(--blue)
 }
 .cover-brand {
-  font-size:7px;
-  letter-spacing:2px;
+  font-weight:700;
+  font-size:11px;
+  letter-spacing:1px;
   text-transform:uppercase;
   margin-bottom:14px
 }
@@ -313,13 +320,15 @@ nav a:hover,.text-button:hover {
   font-size:96px
 }
 .cover-name {
-  font-size:9px;
+  font-weight:700;
+  font-size:13px;
   z-index:2;
   margin-top:auto
 }
 .cover small {
-  font-size:5px;
-  letter-spacing:1.5px;
+  font-weight:700;
+  font-size:11px;
+  letter-spacing:1px;
   margin-top:6px;
   z-index:2;
   opacity:.6
@@ -412,6 +421,7 @@ nav a:hover,.text-button:hover {
   z-index:3
 }
 .floating-note {
+  font-weight:700;
   position:absolute;
   bottom:4px;
   left:5px;
@@ -419,7 +429,7 @@ nav a:hover,.text-button:hover {
   display:flex;
   align-items:center;
   gap:15px;
-  font-size:11px;
+  font-size:14px;
   background:#fffef6;
   padding:14px 20px;
   border-radius:10px;
@@ -431,13 +441,15 @@ nav a:hover,.text-button:hover {
   color:#c18a59
 }
 .trust-strip {
+  font-weight:700;
   display:flex;
   justify-content:center;
-  gap:100px;
+  gap:clamp(20px,5vw,70px);
+  flex-wrap:wrap;
   border-top:1px solid var(--line);
   border-bottom:1px solid var(--line);
   padding:20px;
-  font-size:12px;
+  font-size:15px;
   background:#f8f8ed
 }
 .section {
@@ -452,7 +464,8 @@ nav a:hover,.text-button:hover {
   margin:12px 0
 }
 .section-intro p {
-  font-size:13px
+  font-weight:700;
+  font-size:16px
 }
 .collection-grid {
   display:grid;
@@ -482,8 +495,8 @@ nav a:hover,.text-button:hover {
   font-size:36px
 }
 .collection strong {
-  font-size:11px;
-  font-weight:500
+  font-size:14px;
+  font-weight:700
 }
 .stories {
   padding-top:10px
@@ -500,7 +513,8 @@ nav a:hover,.text-button:hover {
   font-size:36px
 }
 .text-button {
-  font-size:12px;
+  font-weight:700;
+  font-size:15px;
   text-decoration:underline;
   text-underline-offset:5px;
   padding:8px 0
@@ -512,7 +526,8 @@ nav a:hover,.text-button:hover {
   margin:18px 0 29px
 }
 .filters button {
-  font-size:11px;
+  font-weight:700;
+  font-size:14px;
   border:1px solid var(--line);
   padding:7px 15px;
   border-radius:30px
@@ -543,19 +558,21 @@ nav a:hover,.text-button:hover {
   transform:rotate(-2deg) translateY(-5px)
 }
 .book-badge {
+  font-weight:700;
   position:absolute;
   left:15px;
   top:14px;
-  font-size:9px;
+  font-size:14px;
   background:#fffef3d9;
   padding:4px 9px;
   border-radius:20px;
   z-index:4
 }
 .book-meta {
+  font-weight:700;
   display:flex;
   justify-content:space-between;
-  font-size:10px;
+  font-size:14px;
   color:var(--muted);
   margin:18px 0 8px
 }
@@ -563,7 +580,8 @@ nav a:hover,.text-button:hover {
   font:500 23px/1.15 'Fredoka','Noto Sans Tamil',sans-serif
 }
 .book-card p {
-  font-size:12px;
+  font-weight:700;
+  font-size:15px;
   min-height:42px;
   margin:10px 0 15px
 }
@@ -574,14 +592,14 @@ nav a:hover,.text-button:hover {
   border-top:1px solid var(--line);
   width:100%;
   padding:13px 0 0;
-  font-weight:600;
-  font-size:12px
+  font-weight:700;
+  font-size:15px
 }
 .book-action span {
   font-size:18px
 }
 .book-action.muted {
-  font-weight:400
+  font-weight:700
 }
 .how {
   background:#e9eedf;
@@ -611,10 +629,12 @@ nav a:hover,.text-button:hover {
   margin-bottom:18px
 }
 .how-grid h3 {
-  font-size:16px
+  font-weight:700;
+  font-size:19px
 }
 .how-grid p {
-  font-size:12px;
+  font-weight:700;
+  font-size:15px;
   margin-top:10px
 }
 .closing {
@@ -631,7 +651,8 @@ nav a:hover,.text-button:hover {
   margin:15px 0
 }
 .closing p {
-  font-size:13px;
+  font-weight:700;
+  font-size:16px;
   margin:15px 0 25px
 }
 footer {
@@ -643,25 +664,29 @@ footer {
   gap:14px
 }
 footer p {
-  font-size:12px;
+  font-weight:700;
+  font-size:15px;
   grid-column:1
 }
 footer>div {
+  font-weight:700;
   grid-column:2;
   grid-row:1/3;
   display:flex;
   align-items:center;
   justify-content:end;
   gap:35px;
-  font-size:12px
+  font-size:15px
 }
 footer small {
-  font-size:10px;
+  font-weight:700;
+  font-size:14px;
   color:var(--muted);
   grid-column:1/-1;
   margin-top:15px
 }
 .error {
+  font-weight:700;
   max-width:1100px;
   margin:15px auto;
   border:1px solid #c99c8a;
@@ -672,7 +697,7 @@ footer small {
   justify-content:space-between;
   gap:20px;
   border-radius:8px;
-  font-size:13px
+  font-size:16px
 }
 .error button {
   font-size:20px
@@ -701,14 +726,16 @@ footer small {
   text-align:center
 }
 .wizard aside>p {
-  font-size:11px;
+  font-weight:700;
+  font-size:14px;
   margin:10px 0
 }
 .small-note {
+  font-weight:700;
   background:#f3f3e8;
   border-radius:9px;
   padding:15px;
-  font-size:11px;
+  font-size:14px;
   color:var(--muted);
   line-height:1.7;
   margin:18px 0
@@ -718,10 +745,11 @@ footer small {
   padding:0
 }
 .steps {
+  font-weight:700;
   display:flex;
   justify-content:space-between;
   gap:10px;
-  font-size:10px;
+  font-size:14px;
   margin:5px 0 32px
 }
 .steps>span {
@@ -731,13 +759,14 @@ footer small {
   color:#899189
 }
 .steps b {
+  font-weight:700;
   border:1px solid #cbd0c2;
   width:22px;
   height:22px;
   border-radius:50%;
   display:grid;
   place-items:center;
-  font-size:10px
+  font-size:14px
 }
 .steps .current,.steps .done {
   color:var(--green)
@@ -751,14 +780,15 @@ footer small {
   margin-bottom:25px
 }
 .wizard-content p {
-  font-size:13px;
+  font-weight:700;
+  font-size:16px;
   line-height:1.8
 }
 form>label,.wizard-content>label {
   display:block;
   margin:20px 0;
-  font-size:13px;
-  font-weight:600
+  font-size:16px;
+  font-weight:700
 }
 input:not([type=radio]):not([type=checkbox]):not([type=file]),textarea,select {
   display:block;
@@ -769,7 +799,7 @@ input:not([type=radio]):not([type=checkbox]):not([type=file]),textarea,select {
   padding:12px 14px;
   margin-top:8px;
   color:var(--ink);
-  font-weight:400
+  font-weight:700
 }
 fieldset {
   border:0;
@@ -777,8 +807,8 @@ fieldset {
   padding:0
 }
 legend {
-  font-size:13px;
-  font-weight:600;
+  font-size:16px;
+  font-weight:700;
   margin-bottom:10px
 }
 .option-row {
@@ -786,6 +816,7 @@ legend {
   gap:10px
 }
 .option {
+  font-weight:700;
   position:relative;
   border:1px solid #d7dacc;
   border-radius:8px;
@@ -794,7 +825,7 @@ legend {
   justify-content:center;
   gap:8px;
   padding:12px;
-  font-size:12px;
+  font-size:15px;
   flex:1;
   cursor:pointer
 }
@@ -823,8 +854,9 @@ legend {
   position:relative
 }
 .upload input {
+  font-weight:700;
   max-width:100%;
-  font-size:11px
+  font-size:14px
 }
 .upload-icon {
   font-size:40px
@@ -836,8 +868,8 @@ legend {
   border-radius:8px
 }
 .upload>span:last-of-type {
-  font-size:11px;
-  font-weight:400
+  font-size:14px;
+  font-weight:700
 }
 .upload strong {
   overflow-wrap:anywhere
@@ -846,8 +878,8 @@ legend {
   display:flex!important;
   align-items:flex-start;
   gap:10px;
-  font-size:11px!important;
-  font-weight:400!important
+  font-size:14px!important;
+  font-weight:700!important
 }
 .consent input {
   margin-top:4px;
@@ -860,10 +892,11 @@ legend {
   margin-top:30px
 }
 .secondary {
+  font-weight:700;
   border:1px solid #b8c1af;
   border-radius:9px;
   padding:11px 20px;
-  font-size:12px;
+  font-size:15px;
   background:#fffdf6
 }
 .style-options {
@@ -877,21 +910,22 @@ legend {
   align-items:flex-start
 }
 .style-option>span {
-  font-size:11px;
+  font-weight:700;
+  font-size:14px;
   color:var(--muted)
 }
 .optional {
-  font-weight:400;
-  font-size:10px;
+  font-weight:700;
+  font-size:14px;
   margin-left:8px;
   color:var(--muted)
 }
 label>small {
-  font-weight:400;
+  font-weight:700;
   color:var(--muted);
   display:block;
   text-align:right;
-  font-size:10px;
+  font-size:14px;
   margin-top:5px
 }
 .preview-state {
@@ -904,8 +938,9 @@ label>small {
   font-size:70px
 }
 .status-pill {
+  font-weight:700;
   display:inline-block;
-  font-size:10px;
+  font-size:14px;
   border-radius:30px;
   background:#edf0df;
   padding:6px 14px;
@@ -935,7 +970,8 @@ label>small {
   margin:15px 0
 }
 .saved-page>p {
-  font-size:13px
+  font-weight:700;
+  font-size:16px
 }
 .saved-item {
   display:flex;
@@ -954,7 +990,8 @@ label>small {
   flex:1
 }
 .saved-item p {
-  font-size:12px;
+  font-weight:700;
+  font-size:15px;
   margin-top:5px
 }
 .saved-item h3 {
@@ -973,14 +1010,16 @@ label>small {
   margin:15px
 }
 .empty p {
-  font-size:13px;
+  font-weight:700;
+  font-size:16px;
   margin-bottom:25px
 }
 .delete-data {
+  font-weight:700;
   border-top:1px solid var(--line);
   margin-top:45px;
   padding-top:20px;
-  font-size:12px
+  font-size:15px
 }
 .delete-data summary {
   cursor:pointer
@@ -1006,7 +1045,8 @@ label>small {
   max-width:500px
 }
 .studio-login label {
-  font-size:13px
+  font-weight:700;
+  font-size:16px
 }
 .studio-login button {
   margin-top:20px
@@ -1025,7 +1065,7 @@ label>small {
   white-space:pre-wrap;
   background:#f3f3e8;
   padding:18px;
-  font:12px/1.8 monospace;
+  font:600 16px/1.8 monospace;
   border-radius:8px
 }
 .studio-task .option-row {
@@ -1033,7 +1073,8 @@ label>small {
   margin:18px 0
 }
 .studio-task label {
-  font-size:12px
+  font-weight:700;
+  font-size:15px
 }
 .studio-task input[type=file] {
   display:block;
@@ -1045,7 +1086,8 @@ label>small {
   align-items:center
 }
 .studio-task p {
-  font-size:12px
+  font-weight:700;
+  font-size:15px
 }
 .studio-error {
   color:#984f38;
@@ -1131,7 +1173,8 @@ label>small {
 }
 @media(max-width:650px) {
   .announcement {
-    font-size:9px;
+  font-weight:700;
+    font-size:14px;
     padding:8px
   }
   .announcement span {
@@ -1150,23 +1193,25 @@ label>small {
     font-size:26px
   }
   nav {
+  font-weight:700;
     order:3;
     width:100%;
     justify-content:center;
     border-top:1px solid var(--line);
     padding-top:15px;
     margin-top:2px;
-    font-size:12px
+    font-size:15px
   }
   .header-actions {
+  font-weight:700;
     gap:12px;
-    font-size:11px
+    font-size:14px
   }
   .language {
     padding-right:12px
   }
   .saved span {
-    display:none
+    display:inline
   }
   .hero {
     grid-template-columns:1fr;
@@ -1183,12 +1228,14 @@ label>small {
     padding:0 3%
   }
   .hero-copy>p {
-    font-size:14px;
+  font-weight:700;
+    font-size:17px;
     max-width:350px
   }
   .eyebrow {
-    font-size:8px;
-    letter-spacing:1.5px
+  font-weight:700;
+    font-size:14px;
+    letter-spacing:1px
   }
   .hero-art {
     width:100%;
@@ -1212,9 +1259,10 @@ label>small {
     left:0
   }
   .trust-strip {
+  font-weight:700;
     gap:12px;
     flex-wrap:wrap;
-    font-size:9px;
+    font-size:14px;
     padding:15px 8px
   }
   .section {
@@ -1224,7 +1272,8 @@ label>small {
     font-size:31px
   }
   .section-intro p {
-    font-size:12px
+  font-weight:700;
+    font-size:15px
   }
   .collection-grid {
     grid-template-columns:repeat(3,1fr);
@@ -1238,7 +1287,8 @@ label>small {
     border-radius:22px
   }
   .collection strong {
-    font-size:10px
+  font-weight:700;
+    font-size:14px
   }
   .stories {
     padding-top:10px
@@ -1256,8 +1306,9 @@ label>small {
     gap:6px
   }
   .filters button {
+  font-weight:700;
     padding:6px 11px;
-    font-size:10px
+    font-size:14px
   }
   .book-grid {
     grid-template-columns:1fr;
@@ -1280,10 +1331,12 @@ label>small {
     gap:30px 20px
   }
   .how-grid h3 {
-    font-size:15px
+  font-weight:700;
+    font-size:18px
   }
   .how-grid p {
-    font-size:11px
+  font-weight:700;
+    font-size:14px
   }
   .closing h2 {
     font-size:43px
@@ -1317,23 +1370,27 @@ label>small {
     font-size:31px
   }
   .steps {
-    font-size:8px;
+  font-weight:700;
+    font-size:14px;
     gap:8px;
     margin:5px 0 25px
   }
   .steps b {
+  font-weight:700;
     width:19px;
     height:19px;
-    font-size:9px
+    font-size:14px
   }
   .steps>span {
     gap:4px
   }
   .option-row {
+    flex-wrap:wrap;
     gap:6px
   }
   .option {
-    font-size:11px;
+  font-weight:700;
+    font-size:14px;
     padding:10px
   }
   .primary {
@@ -1349,8 +1406,9 @@ label>small {
     margin-left:auto
   }
   .error {
+  font-weight:700;
     margin:10px 5%;
-    font-size:12px
+    font-size:15px
   }
   .studio h1 {
     font-size:35px
@@ -1363,5 +1421,22 @@ label>small {
   *,*:before,*:after {
     transition:none!important;
     animation:none!important
+  }
+}
+
+/* Keep enlarged navigation and helper text comfortable on smaller screens. */
+@media (max-width:950px) {
+  header {
+    flex-wrap:wrap;
+  }
+  nav {
+    order:3;
+    flex-basis:100%;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+  .book-meta {
+    flex-wrap:wrap;
+    gap:4px 12px;
   }
 }
