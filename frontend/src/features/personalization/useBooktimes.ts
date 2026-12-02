@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { api } from "../../lib/api";
+import { actionBook } from "../catalog/actionBook";
 import type { Book, Collection, Draft, Job } from "../../types";
 export function useBooktimes() {
     const [bookLanguage, setBookLanguage] = useState<"en" | "ta">("en");
@@ -21,7 +22,8 @@ export function useBooktimes() {
                 collections: Collection[];
             }>("/catalog"), api("/session", { method: "POST" })])
             .then(([catalog]) => { if (active) {
-            setBooks(catalog.books);
+            const hasActionBook = catalog.books.some(book => book.id === actionBook.id);
+            setBooks(hasActionBook ? catalog.books : [...catalog.books, actionBook]);
             setCollections(catalog.collections);
             setReady(true);
             if (new URLSearchParams(window.location.search).get("view") === "saved") {
