@@ -12,3 +12,16 @@ export const actionBook: Book = {
     languages: ["en"],
     available: false,
 };
+
+export const sensesBook: Book = {
+    id: "five-senses",
+    title: "My Five Senses",
+    ta: "",
+    collection: "alphabet",
+    age: "2–5",
+    color: "mint",
+    symbol: "",
+    description: "Meet the five sense organs and see how we use them every day.",
+    languages: ["en"],
+    available: false,
+};
