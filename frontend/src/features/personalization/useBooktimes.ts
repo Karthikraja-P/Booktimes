@@ -3,9 +3,33 @@ import { useEffect, useRef, useState } from "react";
 import { api } from "../../lib/api";
 import { actionBook, sensesBook } from "../catalog/actionBook";
 import type { Book, Collection, Draft, Job } from "../../types";
+const printableBooks: Book[] = [
+    {
+        id: "abc-adventure",
+        title: "My ABC Adventure",
+        ta: "",
+        collection: "alphabet",
+        age: "1–4",
+        color: "peach",
+        symbol: "Aa",
+        description: "Explore the alphabet with 26 illustrated letters.",
+        languages: ["en"],
+        available: false,
+    },
+    actionBook,
+    sensesBook,
+];
+const printableCollection: Collection = {
+    id: "alphabet",
+    title: "Little learners",
+    ta: "",
+    symbol: "Aa",
+    color: "peach",
+};
+
 export function useBooktimes() {
     const [bookLanguage, setBookLanguage] = useState<"en" | "ta">("en");
-    const [books, setBooks] = useState<Book[]>([]), [collections, setCollections] = useState<Collection[]>([]);
+    const [books, setBooks] = useState<Book[]>(printableBooks), [collections, setCollections] = useState<Collection[]>([printableCollection]);
     const [filter, setFilter] = useState("all"), [selected, setSelected] = useState<Book | null>(null);
     const [view, setView] = useState<"home" | "personalize" | "saved">("home");
     const [step, setStep] = useState(0), [name, setName] = useState(""), [pronouns, setPronouns] = useState("they");
@@ -22,11 +46,12 @@ export function useBooktimes() {
                 collections: Collection[];
             }>("/catalog"), api("/session", { method: "POST" })])
             .then(([catalog]) => { if (active) {
-            const publishedBooks = [actionBook, sensesBook].filter(
+            const publishedBooks = printableBooks.filter(
                 entry => !catalog.books.some(book => book.id === entry.id),
             );
             setBooks([...catalog.books, ...publishedBooks]);
-            setCollections(catalog.collections);
+            const hasLearningCollection = catalog.collections.some(collection => collection.id === printableCollection.id);
+            setCollections(hasLearningCollection ? catalog.collections : [...catalog.collections, printableCollection]);
             setReady(true);
             if (new URLSearchParams(window.location.search).get("view") === "saved") {
                 api<Draft[]>("/personalizations").then(items => {if(active){setSaved(items);setView("saved");}}).catch(e=>{if(active)setError(e.message);});
