@@ -46,12 +46,15 @@ export function useBooktimes() {
                 collections: Collection[];
             }>("/catalog"), api("/session", { method: "POST" })])
             .then(([catalog]) => { if (active) {
-            const publishedBooks = printableBooks.filter(
-                entry => !catalog.books.some(book => book.id === entry.id),
+            const displayedBooks = printableBooks.map(entry => {
+                const book = catalog.books.find(item => item.id === entry.id);
+                return book ? { ...book, collection: entry.collection } : entry;
+            });
+            setBooks(displayedBooks);
+            const learningCollection = catalog.collections.find(
+                collection => collection.id === printableCollection.id,
             );
-            setBooks([...catalog.books, ...publishedBooks]);
-            const hasLearningCollection = catalog.collections.some(collection => collection.id === printableCollection.id);
-            setCollections(hasLearningCollection ? catalog.collections : [...catalog.collections, printableCollection]);
+            setCollections([learningCollection ?? printableCollection]);
             setReady(true);
             if (new URLSearchParams(window.location.search).get("view") === "saved") {
                 api<Draft[]>("/personalizations").then(items => {if(active){setSaved(items);setView("saved");}}).catch(e=>{if(active)setError(e.message);});
