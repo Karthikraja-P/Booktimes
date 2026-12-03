@@ -1842,3 +1842,49 @@ label>small {
   .trust-group { min-width:0; width:100%; flex-wrap:wrap; gap:12px 24px; padding:0 20px; }
   .trust-group[aria-hidden="true"], .trust-pause { display:none; }
 }
+
+.book-cover-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.book-reader {
+  width: min(94vw, 900px);
+  max-height: 94dvh;
+  margin: auto;
+  padding: clamp(12px, 3vw, 24px);
+  border: 0;
+  border-radius: 16px;
+  background: #fffcf5;
+  color: #283228;
+  overflow: auto;
+}
+.book-reader::backdrop { background: rgb(29 29 24 / 65%); }
+.book-reader .book-reader-header,
+.book-reader .book-reader-controls {
+  position: static;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+  background: transparent;
+}
+.book-reader-header h2 { font-size: clamp(1.15rem, 3vw, 1.6rem); margin: 0; }
+.book-reader-controls { margin: 12px 0; }
+.book-reader-page canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 67dvh;
+  width: auto;
+  height: auto;
+  margin: 0 auto 12px;
+  object-fit: contain;
+}
+.book-reader-page canvas[hidden] { display: none; }
