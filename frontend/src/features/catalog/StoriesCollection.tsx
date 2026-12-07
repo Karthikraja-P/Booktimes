@@ -1,4 +1,5 @@
 "use client";
+import { SupportEmail } from "../../components/SupportEmail";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useBooktimes } from "../personalization/useBooktimes";
@@ -55,6 +56,6 @@ export default function StoriesCollection(){
                 {state.ready&&books.length===0?<div className="collection-empty"><span aria-hidden="true">✦</span><h2>No stories match just yet.</h2><p>Try another category or clear your filters to see the full bookshelf.</p><button className="primary" onClick={()=>setFilters(defaults)}>Show all stories</button></div>:<div className="book-grid">{books.map(book=><BookCard key={book.id} book={book} ready={state.ready} onChoose={state.choose}/>)}</div>}
             </section></div>
         </main>}
-        <footer><Link className="logo" href="/">booktimes<span className="logo-dot">.</span></Link><p>Little readers. Big stories. Endless possibilities.</p></footer>
+        <footer><Link className="logo" href="/">booktimes<span className="logo-dot">.</span></Link><p>Little readers. Big stories. Endless possibilities.</p><div><SupportEmail/></div></footer>
     </>;
 }
