@@ -25,3 +25,16 @@ export const sensesBook: Book = {
     languages: ["en"],
     available: false,
 };
+
+export const bodyBook: Book = {
+    id: "amazing-body",
+    title: "My Amazing Body",
+    ta: "",
+    collection: "alphabet",
+    age: "2–5",
+    color: "mint",
+    symbol: "",
+    description: "Find and name body parts, then try two picture-clue activities.",
+    languages: ["en"],
+    available: false,
+};

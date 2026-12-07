@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { api } from "../../lib/api";
-import { actionBook, sensesBook } from "../catalog/actionBook";
+import { actionBook, bodyBook, sensesBook } from "../catalog/actionBook";
 import type { Book, Collection, Draft, Job } from "../../types";
 const printableBooks: Book[] = [
     {
@@ -18,6 +18,7 @@ const printableBooks: Book[] = [
     },
     actionBook,
     sensesBook,
+    bodyBook,
 ];
 const printableCollection: Collection = {
     id: "alphabet",

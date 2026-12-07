@@ -2,13 +2,14 @@
 import { useState } from "react";
 import { BookReader } from "./BookReader";
 import { Cover } from "../../components/BookCover";
-import { actionBook, sensesBook } from "./actionBook";
+import { actionBook, bodyBook, sensesBook } from "./actionBook";
 import type { Book } from "../../types";
 
 export function BookCard({book,ready,onChoose}:{book:Book;ready:boolean;onChoose:(book:Book)=>void}) {
     const illustratedBooks = {
         [actionBook.id]: { slug: "look-what-i-can-do" },
         [sensesBook.id]: { slug: "my-five-senses" },
+        [bodyBook.id]: { slug: "my-amazing-body" },
     };
     const illustratedBook = illustratedBooks[book.id];
     const [previewOpen, setPreviewOpen] = useState(false);
