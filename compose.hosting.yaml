@@ -1,0 +1,18 @@
+services:
+  web:
+    build:
+      context: ./frontend
+      args:
+        INTERNAL_API_URL: "${BOOKTIMES_API_URL:?Set BOOKTIMES_API_URL to the deployed Booktimes API URL}"
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3001:3000"
+    networks:
+      tunnel:
+        aliases:
+          - booktimes-web
+
+networks:
+  tunnel:
+    external: true
+    name: "${BOOKTIMES_TUNNEL_NETWORK:?Set BOOKTIMES_TUNNEL_NETWORK to the existing tunnel container network}"

@@ -5,7 +5,7 @@ COPY package-lock.json ./
 RUN npm ci
 COPY . .
 ENV NEXT_TELEMETRY_DISABLED=1
-ENV INTERNAL_API_URL=http://api:8000
+ARG INTERNAL_API_URL=http://api:8000
 RUN npm run build
 FROM node:24-alpine
 WORKDIR /app
