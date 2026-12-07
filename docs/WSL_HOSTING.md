@@ -23,8 +23,8 @@ The hosted container uses host port 3001. Stop the old Booktimes frontend first 
 
 ## Enable the public origin
 
-Deploy the existing Booktimes AWS stack with `AppOrigin=https://booktimes.vastrax.ai` and `SecureCookies=true`. The existing [PowerShell deployment script](../scripts/deploy-aws.ps1) sets secure cookies when passed the HTTPS origin through `-AppOrigin`. Preserve the stack's current storage parameters. The AWS backend accepts one exact browser origin, so use the HTTPS hostname for account and admin testing once this is set.
+Deploy the existing Booktimes AWS stack with `AppOrigin=https://booktimes.in` and `SecureCookies=true`. The existing [PowerShell deployment script](../scripts/deploy-aws.ps1) sets secure cookies when passed the HTTPS origin through `-AppOrigin`. Preserve the stack's current storage parameters. The AWS backend accepts one exact browser origin, so use the HTTPS hostname for account and admin testing once this is set.
 
-In the existing Cloudflare Tunnel, add a published application route for `booktimes.vastrax.ai` to `http://booktimes-web:3000`. The service name resolves from the tunnel container on the shared Docker network. Use the new hostname in its own route.
+Add `booktimes.in` as a separate Cloudflare zone, review any existing DNS records, and set the nameservers assigned by Cloudflare at GoDaddy. Once the zone is active, use the existing Cloudflare Tunnel to add a published application route for `booktimes.in` to `http://booktimes-web:3000`. The service name resolves from the tunnel container on the shared Docker network. Use the new hostname in its own route.
 
 Verify `/stories`, all four PDF previews, `/api/health`, test-account sign-in and `/admin` over HTTPS. The PC, WSL, Docker and tunnel must stay running for the public site to remain available.
