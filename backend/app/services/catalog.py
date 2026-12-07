@@ -11,6 +11,11 @@ COLLECTIONS = [
         "ta": "முதல் அனுபவங்கள்", "symbol": "★", "color": "pink"},
     {"id": "family", "title": "Made for family",
         "ta": "குடும்பக் கதைகள்", "symbol": "⌂", "color": "blue"},
+    {"id": "kids", "title": "Kids", "ta": "", "symbol": "", "color": "peach"},
+    {"id": "customized-stories", "title": "Customized Stories", "ta": "", "symbol": "", "color": "peach"},
+    {"id": "medical", "title": "Medical", "ta": "", "symbol": "", "color": "peach"},
+    {"id": "engineering", "title": "Engineering", "ta": "", "symbol": "", "color": "peach"},
+    {"id": "competitive-exams", "title": "Competitive Exams", "ta": "", "symbol": "", "color": "peach"},
 ]
 
 # Sample catalogue only. No commercial prices or finished book artwork are implied.

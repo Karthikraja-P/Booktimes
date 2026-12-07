@@ -4,10 +4,10 @@ import Link from "next/link";
 import { BookCard } from "./BookCard";
 import { Cover } from "../../components/BookCover";
 import { TrustStrip } from "./TrustStrip";
-import { categoryLabel } from "./CategoryList";
+import { bookMatchesCategory, categoryLabel } from "./categories";
 export function Storefront(state: BooktimesState) {
     const { books, collections, filter, setFilter, name, photo, error, ready, choose, approve } = state;
-    const visibleBooks = books.filter(book => filter === "all" || book.collection === filter);
+    const visibleBooks = books.filter(book => filter === "all" || bookMatchesCategory(book, filter));
     const category = collections.find(item => item.id === filter);
     function selectCategory(id:string) {
         setFilter(id);

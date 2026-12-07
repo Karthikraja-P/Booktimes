@@ -14,6 +14,7 @@ export type Book = {
     available: boolean;
 };
 export type Collection = {
+    parentId?: string;
     id: string;
     title: string;
     ta: string;

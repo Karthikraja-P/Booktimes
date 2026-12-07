@@ -2,7 +2,8 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "../../lib/api";
 import { actionBook, bodyBook, sensesBook } from "../catalog/actionBook";
-import type { Book, Collection, Draft, Job } from "../../types";
+import { categories } from "../catalog/categories";
+import type { Book, Draft, Job } from "../../types";
 const printableBooks: Book[] = [
     {
         id: "abc-adventure",
@@ -20,17 +21,10 @@ const printableBooks: Book[] = [
     sensesBook,
     bodyBook,
 ];
-const printableCollection: Collection = {
-    id: "alphabet",
-    title: "Little learners",
-    ta: "",
-    symbol: "Aa",
-    color: "peach",
-};
-
 export function useBooktimes() {
     const [bookLanguage, setBookLanguage] = useState<"en" | "ta">("en");
-    const [books, setBooks] = useState<Book[]>(printableBooks), [collections, setCollections] = useState<Collection[]>([printableCollection]);
+    const [books, setBooks] = useState<Book[]>(printableBooks);
+    const collections = categories;
     const [filter, setFilter] = useState("all"), [selected, setSelected] = useState<Book | null>(null);
     const [view, setView] = useState<"home" | "personalize" | "saved">("home");
     const [step, setStep] = useState(0), [name, setName] = useState(""), [pronouns, setPronouns] = useState("they");
@@ -43,19 +37,19 @@ export function useBooktimes() {
     useEffect(() => {
         let active = true;
         Promise.all([api<{
-                books: Book[];
-                collections: Collection[];
+                books: (Book & { record_id?: string })[];
             }>("/catalog"), api("/session", { method: "POST" })])
             .then(([catalog]) => { if (active) {
             const displayedBooks = printableBooks.map(entry => {
                 const book = catalog.books.find(item => item.id === entry.id);
                 return book ? { ...book, collection: entry.collection } : entry;
             });
-            setBooks(displayedBooks);
-            const learningCollection = catalog.collections.find(
-                collection => collection.id === printableCollection.id,
+            const addedBooks = catalog.books.filter(book =>
+                book.record_id &&
+                !printableBooks.some(entry => entry.id === book.id) &&
+                categories.some(category => category.id === book.collection)
             );
-            setCollections([learningCollection ?? printableCollection]);
+            setBooks([...displayedBooks, ...addedBooks]);
             setReady(true);
             if (new URLSearchParams(window.location.search).get("view") === "saved") {
                 api<Draft[]>("/personalizations").then(items => {if(active){setSaved(items);setView("saved");}}).catch(e=>{if(active)setError(e.message);});

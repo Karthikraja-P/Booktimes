@@ -7,7 +7,7 @@ import { PersonalizationWizard } from "../personalization/PersonalizationWizard"
 import { MyStories } from "../personalization/MyStories";
 import { AccountMenu } from "../account/AccountMenu";
 import { BookCard } from "./BookCard";
-import { categoryLabel } from "./CategoryList";
+import { bookMatchesCategory, categoryLabel } from "./categories";
 import type { Book } from "../../types";
 
 type Filters={categories:string[];languages:string[];styles:string[];age:string;available:boolean;query:string;budget:string;sort:string};
@@ -24,7 +24,7 @@ export default function StoriesCollection(){
     const hasPrices=state.books.some(book=>Number.isFinite(price(book)));
     const active=filters.categories.length+filters.languages.length+filters.styles.length+Number(!!filters.age)+Number(filters.available)+Number(!!filters.budget)+Number(!!filters.query);
     const books=state.books.filter(book=>{
-        if(filters.categories.length&&!filters.categories.includes(book.collection))return false;
+        if(filters.categories.length&&!filters.categories.some(category => bookMatchesCategory(book,category)))return false;
         if(filters.languages.length&&!filters.languages.some(language=>(book.languages||["en","ta"]).includes(language as "en"|"ta")))return false;
         if(filters.styles.length&&!filters.styles.some(style=>book.styles?.includes(style)))return false;
         if(filters.available&&!book.available)return false;
@@ -46,14 +46,14 @@ export default function StoriesCollection(){
             <div className="collection-intro"><span className="eyebrow">A BOOKSHELF OF POSSIBILITIES</span><h1>Find their next adventure.</h1><p>Explore every story, then find the one that feels like them.</p></div>
             <div className="collection-toolbar"><label className="collection-search"><span className="sr-only">Search stories</span><input type="search" placeholder="Search stories…" value={filters.query} onChange={event=>setFilters({...filters,query:event.target.value})}/></label><button className="secondary collection-filter-toggle" aria-expanded={filtersOpen} aria-controls="story-filters" onClick={()=>setFiltersOpen(!filtersOpen)}>Filters {active?`(${active})`:""}</button><label className="collection-sort">Sort by<select value={filters.sort} onChange={event=>setFilters({...filters,sort:event.target.value})}><option value="recommended">Recommended</option><option value="title-asc">Title: A–Z</option><option value="title-desc">Title: Z–A</option><option value="age">Age: youngest first</option>{hasPrices&&<><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></>}</select></label></div>
             <div className="collection-layout"><aside id="story-filters" className={`collection-sidebar${filtersOpen?" filters-open":""}`} aria-label="Story filters"><div className="collection-filter-heading"><h2>Filters</h2><button className="text-button" onClick={()=>setFilters(defaults)} disabled={!active&&filters.sort==="recommended"}>Reset all</button></div>
-                <fieldset><legend>Category</legend>{state.collections.map(category=><label key={category.id}><input type="checkbox" checked={filters.categories.includes(category.id)} onChange={()=>toggle("categories",category.id)}/><span>{categoryLabel(category)}</span><small>{state.books.filter(book=>book.collection===category.id).length}</small></label>)}</fieldset>
+                <fieldset><legend>Category</legend>{state.collections.map(category=><label key={category.id}><input type="checkbox" checked={filters.categories.includes(category.id)} onChange={()=>toggle("categories",category.id)}/><span>{categoryLabel(category)}</span><small>{state.books.filter(book=>bookMatchesCategory(book,category.id)).length}</small></label>)}</fieldset>
                 <label className="collection-age">Child’s age<select value={filters.age} onChange={event=>setFilters({...filters,age:event.target.value})}><option value="">All ages</option>{Array.from({length:13},(_,age)=><option value={age} key={age}>{age===0?"Under 1":`${age} ${age===1?"year":"years"}`}</option>)}</select></label>
                 <fieldset><legend>Book language</legend>{[["en","English"],["ta","Tamil"]].map(([value,label])=><label key={value}><input type="checkbox" checked={filters.languages.includes(value)} onChange={()=>toggle("languages",value)}/><span>{label}</span></label>)}</fieldset>
                 <fieldset><legend>Character style</legend>{[["semi-realistic","Storybook"],["photorealistic","True to life"]].map(([value,label])=><label key={value}><input type="checkbox" checked={filters.styles.includes(value)} onChange={()=>toggle("styles",value)}/><span>{label}</span></label>)}</fieldset>
                 <fieldset><legend>Availability</legend><label><input type="checkbox" checked={filters.available} onChange={event=>setFilters({...filters,available:event.target.checked})}/><span>Ready to personalize</span></label></fieldset>
                 {hasPrices&&<label className="collection-age">Maximum price (₹)<input type="number" min="0" step="1" placeholder="Any price" value={filters.budget} onChange={event=>setFilters({...filters,budget:event.target.value})}/></label>}
             </aside><section className="collection-results" aria-label="Story results"><div className="collection-result-summary" role="status">{!state.ready&&!state.error?"Opening the bookshelf…":`${books.length} ${books.length===1?"story":"stories"} found`}{active>0&&<button className="text-button" onClick={()=>setFilters(defaults)}>Clear filters</button>}</div>
-                {state.ready&&books.length===0?<div className="collection-empty"><span aria-hidden="true">✦</span><h2>No stories match just yet.</h2><p>Try another category or clear your filters to see the full bookshelf.</p><button className="primary" onClick={()=>setFilters(defaults)}>Show all stories</button></div>:<div className="book-grid">{books.map(book=><BookCard key={book.id} book={book} ready={state.ready} onChoose={state.choose}/>)}</div>}
+                {(state.ready||state.error)&&books.length===0?<div className="collection-empty"><span aria-hidden="true">✦</span><h2>No books here yet.</h2><p>Try another category or clear your filters to see the full bookshelf.</p><button className="primary" onClick={()=>setFilters(defaults)}>Show all stories</button></div>:<div className="book-grid">{books.map(book=><BookCard key={book.id} book={book} ready={state.ready} onChoose={state.choose}/>)}</div>}
             </section></div>
         </main>}
         <footer><Link className="logo" href="/">booktimes<span className="logo-dot">.</span></Link><p>Little readers. Big stories. Endless possibilities.</p><div><SupportEmail/></div></footer>
