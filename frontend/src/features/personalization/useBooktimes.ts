@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "../../lib/api";
 import { actionBook, bodyBook, sensesBook } from "../catalog/actionBook";
+import { customizedStories } from "../catalog/customizedStories";
 import { categories } from "../catalog/categories";
 import type { Book, Draft, Job } from "../../types";
 const printableBooks: Book[] = [
@@ -20,6 +21,7 @@ const printableBooks: Book[] = [
     actionBook,
     sensesBook,
     bodyBook,
+    ...customizedStories,
 ];
 export function useBooktimes() {
     const [bookLanguage, setBookLanguage] = useState<"en" | "ta">("en");
