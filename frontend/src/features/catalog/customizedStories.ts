@@ -36,6 +36,41 @@ const storyDetails = [
         age: "5–9",
         color: "peach",
     },
+    {
+        id: "little-flag-that-found-its-way-home",
+        title: "The Little Flag That Found Its Way Home",
+        description: "A playful gust carries a handmade tricolour across town, bringing Aarohi and her neighbours together.",
+        age: "5–9",
+        color: "peach",
+    },
+    {
+        id: "great-little-wheel-race",
+        title: "The Great Little Wheel Race",
+        description: "Five friends ride a bicycle race and discover what it means to cross the finish line together.",
+        age: "5–9",
+        color: "yellow",
+    },
+    {
+        id: "holiday-match-that-made-room-for-everyone",
+        title: "The Holiday Match That Made Room for Everyone",
+        description: "Friends make new rules for a holiday cricket match so younger players and beginners can join in.",
+        age: "5–9",
+        color: "mint",
+    },
+    {
+        id: "little-bridge-of-big-hearts",
+        title: "The Little Bridge of Big Hearts",
+        description: "Aarav, his friends, and their puppy Biscuit build a garden bridge everyone can use.",
+        age: "4–8",
+        color: "pink",
+    },
+    {
+        id: "day-the-zoo-taught-us-to-listen",
+        title: "The Day the Zoo Taught Us to Listen",
+        description: "Young explorers slow down at the zoo and discover the sounds they had been walking past.",
+        age: "4–8",
+        color: "blue",
+    },
 ];
 
 export const customizedStories: Book[] = storyDetails.map(story => ({
