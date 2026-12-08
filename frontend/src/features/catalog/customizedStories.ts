@@ -71,6 +71,41 @@ const storyDetails = [
         age: "4–8",
         color: "blue",
     },
+    {
+        title: "The Map That Changed When We Helped",
+        id: "map-that-changed-when-we-helped",
+        description: "At the Little Wonders Festival, Nila discovers a map that reveals new paths each time her friends lend a hand.",
+        age: "5–9",
+        color: "yellow",
+    },
+    {
+        title: "The Map of Mum's Little Joys",
+        id: "map-of-mums-little-joys",
+        description: "A child makes Mum a treasure map of her favourite little moments, from spiced tea to porch blossoms.",
+        age: "4–8",
+        color: "pink",
+    },
+    {
+        title: "The Little Seed That Brought Us Together",
+        id: "little-seed-that-brought-us-together",
+        description: "Aarav, his friends, and a playful puppy plant a seed and learn how patience and teamwork help it grow.",
+        age: "4–8",
+        color: "mint",
+    },
+    {
+        title: "The Little Trip That Took the Long Way",
+        id: "little-trip-that-took-the-long-way",
+        description: "A family follows unexpected detours and discovers how a longer journey can make room for memorable moments.",
+        age: "4–8",
+        color: "blue",
+    },
+    {
+        title: "The Little Paws That Found a Safe Home",
+        id: "little-paws-that-found-a-safe-home",
+        description: "Friends hear a whimper in a quiet lane and help a lost puppy find a safe, loving home.",
+        age: "4–8",
+        color: "peach",
+    },
 ];
 
 export const customizedStories: Book[] = storyDetails.map(story => ({
